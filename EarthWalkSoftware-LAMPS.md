@@ -8,9 +8,9 @@ The purpose of the **earthwalksoftware/alpine-LAMPS** project is to provide a qu
 The alpine-LAMPS repository contains a group of shell scripts designed to install, setup and maintain a "latest" version of a LAMPS (Linux-Apache-MariaDB-Php-Subversion) server.  The following docker-based Alpine Linux images will be installed in Docker on a Linux host:
 
   - #### Apache 2.2 Web Server
-    + from nimmis/alpine-apache (https://hub.docker.com/r/nimmis/alpine-apache/)
+    + from [nimmis/alpine-apache] (https://hub.docker.com/r/nimmis/alpine-apache/)
   - #### MariaDB Database Server (a MySql spin)
-    + from nimmis/alpine-mariadb (https://hub.docker.com/r/nimmis/alpine-mariadb/)
+    + from [nimmis/alpine-mariadb] (https://hub.docker.com/r/nimmis/alpine-mariadb/)
   - #### PHP 7 or PHP 5 or both
     + from nimmis/alpine-apache-php7 (https://hub.docker.com/r/nimmis/alpine-apache-php7/)
     + from nimmis/alpine-apache-php5 (https://hub.docker.com/r/nimmis/alpine-apache-php5/)
