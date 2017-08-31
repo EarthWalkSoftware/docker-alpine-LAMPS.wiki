@@ -1,3 +1,5 @@
+## THIS WIKI IS CURRENTLY UNDER DEVELOPMENT (2017-08-30).
+***
 ### LAMPS (Linux-Apache-Mariadb-Php-Subversion) 
 ### in a group of docker Alpine Linux images
 ____
