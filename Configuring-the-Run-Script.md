@@ -62,7 +62,7 @@ The run script, **lamps-run**, creates and runs containers from each of the down
 ***
 3.Configure the **mariadb** (**MariaDB**) container.
 
-       docker run -d --name=mariadb --restart unless-stopped -p 3306:3306 -e MARIADB_DATABASE=database-name -e MARIADB_ROOT_PASSWORD=root-password -e MARIADB_REMOTE_ROOT=yes -e MARIADB_USER=user-name -e MARIADB_PASSWORD=user-password -v /home/user-name/mariadb:/data mariadb:latest  
+       docker run -d --name=mariadb --restart unless-stopped -p 3306:3306 -e MARIADB_DATABASE=database-name -e MARIADB_ROOT_PASSWORD=password -e MARIADB_REMOTE_ROOT=yes -e MARIADB_USER=user-name -e MARIADB_PASSWORD=user-password -v /home/user-name/mariadb:/data mariadb:latest  
 
    #### Goto [nimmis/alpine-mariadb](https://hub.docker.com/r/nimmis/alpine-mariadb/) for a complete discussion of the available options and settings.  
 
