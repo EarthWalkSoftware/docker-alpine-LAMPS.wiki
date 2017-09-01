@@ -1,4 +1,4 @@
-### Quick Start
+### Installing LAMPS Scripts
 ***
 The **alpine-lamps** container can be downloaded and installed in the user's home folder (at **/home/user-name/bin**) with the following command:
 
