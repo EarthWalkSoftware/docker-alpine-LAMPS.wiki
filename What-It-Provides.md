@@ -25,3 +25,4 @@ This image is used to build a docker container to install the following LAMPS sc
    Restart all LAMPS containers
 - #### lamps-run
    Run (create and start) all LAMPS containers in the proper sequence and with the proper options and environment variables.
+***
