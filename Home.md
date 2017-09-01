@@ -1,9 +1,9 @@
 ### LAMPS (Linux-Apache-Mariadb-Php-Subversion) 
 ### in a group of docker [Alpine Linux](https://alpinelinux.org/) images
 ____
-The purpose of the **earthwalksoftware/alpine-LAMPS** project is to provide a quick and reliable way to install **LAMPS** systems.  The plug-in architecture of Docker makes it possible to scale the installation to meet the needs of the user.
+The purpose of the **earthwalksoftware/alpine-LAMPS** project is to provide a quick and reliable way to install **LAMPS** systems.  The plug-in architecture of [Docker](https://www.docker.com/) makes it possible to scale the installation to meet the needs of the user.
 
-The alpine-LAMPS repository contains a group of shell scripts designed to install, setup and maintain a "latest" version of a LAMPS (Linux-Apache-MariaDB-Php-Subversion) server.  The following docker-based Alpine Linux images will be installed on a Linux host:
+The alpine-LAMPS repository contains a group of shell scripts designed to install, setup and maintain a "latest" version of a LAMPS (Linux-Apache-MariaDB-Php-Subversion) server.  The following docker-based [Alpine Linux](https://alpinelinux.org/) images will be installed on a Linux host:
 
   - #### Apache 2.2 Web Server
     + from [nimmis/alpine-apache](https://hub.docker.com/r/nimmis/alpine-apache/)
