@@ -1,13 +1,10 @@
 ### Quick Start
 ***
-Run latest version (user=guest , password=guest)
+The **alpine-lamps** container can be downloaded and installed in the user's home folder (at **/home/user-name/bin**) with the following command:
 
-      docker run -d -P --name=apache-svn earthwalksoftware/alpine-svn  
+    docker run --rm --name=lamps -e $(id -u):LUID -e $(id -g):LGID -v /home/$(id -u -n):/scripts  earthwalksoftware/alpine-lamps  
 
-This will run subversion in a container named apache-svn.  The subversion repositories  
-will be in a folder (/svn) inside the container.  The container may be accessed from the  
-docker host at
+This will pull down the EarthWalkSoftware/alpine-lamps image from Docker Hub, create and run the lamps container, and install the lamps scripts in the user's "bin" folder of the indicated location (/home/<user name>/bin)
 
-   http://localhost/svn/reponame
-
-and at the docker host IP address from external hosts.
+Proceed to the [Set-up and Install LAMPS](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Pre-install)
+***
