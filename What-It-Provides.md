@@ -1,27 +1,27 @@
 ### What It Provides
 This image is used to build a docker container to install the following LAMPS scripts on the docker container host, providing utility and control scripts to install and manage LAMPS images and containers:
 #### Utility Scripts
-- #### install
+- #### lamps-install
    Download, create localized images, and remove the original images.
-- #### pullall
+- #### lamps-pull
    Pull all LAMPS images to the docker host.
-- #### rmall
+- #### lamps-rm
    Remove all LAMPS containers.
-- #### rmiall
+- #### lamps-rmi
    Remove all LAMPS images.
-- #### rmpulls
+- #### lamps-rmpulls
    Remove all originally pulled (non-localized) LAMPS images.
-- #### tagall
+- #### lamps-tag
    Localize all newly pulled images.
-- #### uninstall
+- #### lamps-uninstall
    Stop and remove all LAMPS containers and images.
 
 #### Control Scripts
-- #### startall
+- #### lamps-start
    Start all LAMPS containers
-- #### stopall
+- #### lamps-stop
    Stop all running LAMPS containers.
-- #### restartall
+- #### lamps-restart
    Restart all LAMPS containers
-- #### runall
+- #### lamps-run
    Run (create and start) all LAMPS containers in the proper sequence and with the proper options and environment variables.
