@@ -1,5 +1,5 @@
 ### LAMPS (Linux-Apache-Mariadb-Php-Subversion) 
-### in a group of docker Alpine Linux images
+### in a group of docker [Alpine Linux](https://alpinelinux.org/) images
 ____
 The purpose of the **earthwalksoftware/alpine-LAMPS** project is to provide a quick and reliable way to install **LAMPS** systems.  The plug-in architecture of Docker makes it possible to scale the installation to meet the needs of the user.
 
@@ -17,7 +17,7 @@ The alpine-LAMPS repository contains a group of shell scripts designed to instal
   - #### phpMyAdmin
     + from [phpmyadmin/phpmyadmin](https://hub.docker.com/r/phpmyadmin/phpmyadmin/)  
 
-All of these docker images are well documented and maintained on Docker Hub (hub.docker.com), with the source maintained on GitHub (github.com).  
+All of these docker images are well documented and maintained on [Docker Hub](hub.docker.com), with the source maintained on [GitHub](github.com).  
 
-The use of Alpine Linux and [nimmis/alpine-micro](https://hub.docker.com/r/nimmis/alpine-micro/) containers keeps the docker image overhead to less than 600 MB.
+The use of [Alpine Linux](https://alpinelinux.org/) and [nimmis/alpine-micro](https://hub.docker.com/r/nimmis/alpine-micro/) containers keeps the docker image overhead to less than 600 MB.
 
