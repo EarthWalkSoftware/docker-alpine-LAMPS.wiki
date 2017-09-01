@@ -1,7 +1,7 @@
 ### Configuring the *Run* Script
 ***
 The run script, **lamps-run**, creates and runs containers from each of the downloaded images.  The containers that are created must be configured in the **lamps-run** script to set the run-time options.
-
+***
 1. Configure the **apache** container (**Apache 2.2 + PHP-7**).
 
         docker run -d --name=apache --restart unless-stopped -p 80:80 -p 443:443 -v /path-to-html-document:/web  apache-php7:latest  
@@ -30,7 +30,7 @@ The run script, **lamps-run**, creates and runs containers from each of the down
            -v docker-host-volume:/web  
 
      - In the command line above, *-v /path-to-html-document* maps the *docker-host-volume /path-to-html-document* to *container volume /web*.
-
+***
 2. Configure the **apache-php5** container (**Apache 2.2 + PHP-5**).
 
         docker run -d --name=apache-php5 --restart unless-stopped -p 8000:80 -p 8001:443 -v /path-to-html-document:/web  apache-php5:latest  
@@ -59,7 +59,7 @@ The run script, **lamps-run**, creates and runs containers from each of the down
            -v docker-host-volume:/web  
 
      - In the command line above, *-v /path-to-html-document* maps the *docker-host-volume /path-to-html-document* to *container volume /web*.
-
+***
 3.Configure the **mariadb** (**MariaDB**) container.
 
        docker run -d --name=mariadb --restart unless-stopped -p 3306:3306 -e MARIADB_DATABASE=database-name -e MARIADB_ROOT_PASSWORD=root-password -e MARIADB_REMOTE_ROOT=yes -e MARIADB_USER=user-name -e MARIADB_PASSWORD=user-password -v /home/user-name/mariadb:/data mariadb:latest  
@@ -69,10 +69,24 @@ The run script, **lamps-run**, creates and runs containers from each of the down
    #### Minimum Option Settings
 
    + **Volume**  
-     Set the **mariadb-folder-path** by mapping a *docker host volume* to *container volume /web*
+     Set the **mariadb-folder-path** by mapping a *docker host volume* to *container volume /data*
 
-           -v docker-host-volume:/web  
+           -v docker-host-volume:/data  
 
      - In the command line above, *-v /home/user-name/mariadb* maps the *docker-host-volume /home/user-name/mariadb* to *container volume /data*.
 
- 
+   #### Environment Settings
+
+   + **MARIADB_DATABASE**  
+     Set the **database-name** by assigning the name of the database to use/create
+
+           -e MARIADB_DATABASE=db  
+
+     - In the command line above, *-e MARIADB_DATABASE=database-name* assigns the string *database-name* to *container environment variable MARIADB_DATABASE*.
+
+   + **MARIADB_ROOT_PASSWORD**  
+     Set the **root-password** by assigning the database root (administrative) password
+
+           -e MARIADB_ROOT_PASSWORD=password  
+
+     - In the command line above, *-e -e MARIADB_ROOT_PASSWORD=password* assigns the string *password* to *container environment variable MARIADB_ROOT_PASSWORD*.
