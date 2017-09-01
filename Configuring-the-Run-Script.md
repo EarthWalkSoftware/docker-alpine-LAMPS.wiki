@@ -18,7 +18,7 @@ The run script, **lamps-run**, creates and runs containers from each of the down
      - In the command line above, *-p 80:80* maps the *docker host port 80* to *container port 80*.  
 
    + **https Port**  
-     Set the **http** port by mapping a *docker host port* to *container port 80*
+     Set the **https** port by mapping a *docker host port* to *container port 80*
 
            -p docker-host-port:443  
 
@@ -31,32 +31,33 @@ The run script, **lamps-run**, creates and runs containers from each of the down
 
      - In the command line above, *-v /path-to-html-document* maps the *docker-host-volume /path-to-html-document* to *container volume /web*.
 
-2. Configure the **apache** (**Apache 2.2 + PHP-7**)
+2. Configure the **apache-php5** (**Apache 2.2 + PHP-5**)
 
-        docker run -d --name=apache --restart unless-stopped -p 80:80 -p 443:443 -v /path-to-html-document:/web  apache-php7:latest  
+        docker run -d --name=apache-php5 --restart unless-stopped -p 8000:80 -p 8001:443 -v /path-to-html-document:/web  apache-php5:latest  
 
-   #### Goto [nimmis/alpine-apache-php7](https://hub.docker.com/r/nimmis/alpine-apache-php7/) for a complete discussion of the available options and settings.  
+   #### Goto [nimmis/alpine-apache-php5](https://hub.docker.com/r/nimmis/alpine-apache-php5/) for a complete discussion of the available options and settings.  
 
    #### Minimum Option Settings
 
-   **http Port**  
-   Set the **http** port by mapping an external port (docker host) to the internal port (80)  
+   + **http Port**  
+     Set the **http** port by mapping a *docker host port* to *container port 80*
 
-        -p *docker-host-port*:*container-port*
+           -p docker-host-port:80  
 
-   - In the command line above, *-p 80:80* maps the *docker host port 80* to *container port 80*.  
+     - In the command line above, *-p 8000:80* maps the *docker host port 8000* to *container port 80*.  
 
-   **https Port**  
-   Set the **https** port by mapping a docker host port to the container port 443  
+   + **https Port**  
+     Set the **https** port by mapping a *docker host port* to *container port 80*
 
-        -p *docker-host-port*:*container-port*
+           -p docker-host-port:443  
 
-   - In the command line above, *-p 443:443* maps the *docker host port 443* to *container port 443*.
+     - In the command line above, *-p 8001:443* maps the *docker host port 8001* to *container port 443*.  
 
-   **Apache Document Volume**  
-   Set the **Apache Document Volume** by mapping a docker host folder to *container volume*
+   + **Volume**  
+     Set the **Apache Document Volume** by mapping a docker host folder to *container volume*
 
-        -v *docker-volume*:*container-volume*
+           -v docker-host-volume:/web  
 
-   - In the command line above, *-v /path-to-html-document* maps the *docker volume /web* to *container volume /scripts*.
+     - In the command line above, *-v /path-to-html-document* maps the *docker-host-volume /path-to-html-document* to *container volume /web*.
 
+3. 
