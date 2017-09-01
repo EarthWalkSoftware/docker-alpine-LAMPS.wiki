@@ -6,18 +6,18 @@ The purpose of the **earthwalksoftware/alpine-LAMPS** project is to provide a qu
 The alpine-LAMPS repository contains a group of shell scripts designed to install, setup and maintain a "latest" version of a LAMPS (Linux-Apache-MariaDB-Php-Subversion) server.  The following docker-based Alpine Linux images will be installed on a Linux host:
 
   - #### Apache 2.2 Web Server
-    + from nimmis/alpine-apache (https://hub.docker.com/r/nimmis/alpine-apache/)
+    + from [nimmis/alpine-apache](https://hub.docker.com/r/nimmis/alpine-apache/)
   - #### MariaDB Database Server (a MySql spin)
-    + from nimmis/alpine-mariadb (https://hub.docker.com/r/nimmis/alpine-mariadb/)
+    + from [nimmis/alpine-mariadb](https://hub.docker.com/r/nimmis/alpine-mariadb/)
   - #### PHP 7 or PHP 5 or both
-    + from nimmis/alpine-apache-php7 (https://hub.docker.com/r/nimmis/alpine-apache-php7/)
-    + from nimmis/alpine-apache-php5 (https://hub.docker.com/r/nimmis/alpine-apache-php5/)
+    + from [nimmis/alpine-apache-php7](https://hub.docker.com/r/nimmis/alpine-apache-php7/)
+    + from [nimmis/alpine-apache-php5](https://hub.docker.com/r/nimmis/alpine-apache-php5/)
   - #### Subversion Server (Apache2.2 + WebDAV + DAV-SVN)
-    + from earthwalksoftware/alpine-svn (https://hub.docker.com/r/earthwalksoftware/alpine-svn/)
+    + from [earthwalksoftware/alpine-svn](https://hub.docker.com/r/earthwalksoftware/alpine-svn/)
   - #### phpMyAdmin
-    + from phpmyadmin/phpmyadmin (https://hub.docker.com/r/phpmyadmin/phpmyadmin/)  
+    + from [phpmyadmin/phpmyadmin](https://hub.docker.com/r/phpmyadmin/phpmyadmin/)  
 
 All of these docker images are well documented and maintained on Docker Hub (hub.docker.com), with the source maintained on GitHub (github.com).  
 
-The use of Alpine Linux and nimmis/alpine-micro containers (https://hub.docker.com/r/nimmis/alpine-micro/) keeps the docker image overhead to less than 600 MB.
+The use of Alpine Linux and [nimmis/alpine-micro](https://hub.docker.com/r/nimmis/alpine-micro/) containers keeps the docker image overhead to less than 600 MB.
 
