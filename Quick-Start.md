@@ -8,7 +8,7 @@ This will pull down the **earthwalksoftware/alpine-lamps** image from [Docker Hu
 
     docker run --rm --name=lamps -e 0:LUID -e 0:LGID -v /usr/local:/scripts  earthwalksoftware/alpine-lamps
 
-This will pull down the **earthwalksoftware/alpine-lamps** image from [Docker Hub](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/hub.docker.com), create and run the lamps container, and install the lamps scripts as root in the /usr/local/bin folder.
+This will pull down the **earthwalksoftware/alpine-lamps** image from [Docker Hub](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/hub.docker.com), create and run the lamps container, and install the lamps scripts as root in the **/usr/local/bin** folder.
 
 #### Proceed to the [Set-up and Install LAMPS](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Pre-install).
 ***
