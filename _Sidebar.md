@@ -2,5 +2,6 @@
 ***
 [What It Provides](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/What-It-Provides)  
 [Installing the LAMPS Scripts](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Installing-the-LAMPS-Scripts)
+[Configuring the Run Script](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Configuring-the-Run-Script)
 ***
 [License](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/License)
