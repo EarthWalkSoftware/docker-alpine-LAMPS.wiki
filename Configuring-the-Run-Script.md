@@ -11,25 +11,25 @@ The run script, **lamps-run**, creates and runs containers from each of the down
    #### Minimum Option Settings
 
    + **http Port**  
-   Set the **http** port by mapping an external port (docker host) to the internal port (80)  
+     Set the **http** port by mapping a *docker host port* to *container port 80*
 
-        -p *docker-host-port*:*container-port*
+           -p docker-host-port:80  
 
      - In the command line above, *-p 80:80* maps the *docker host port 80* to *container port 80*.  
 
    + **https Port**  
-   Set the **https** port by mapping a docker host port to the container port 443  
+     Set the **http** port by mapping a *docker host port* to *container port 80*
 
-        -p *docker-host-port*:*container-port*
+           -p docker-host-port:443  
 
-     - In the command line above, *-p 443:443* maps the *docker host port 443* to *container port 443*.
+     - In the command line above, *-p 443:443* maps the *docker host port 443* to *container port 443*.  
 
    + **Volume**  
-   Set the **Apache Document Volume** by mapping a docker host folder to *container volume*
+     Set the **Apache Document Volume** by mapping a docker host folder to *container volume*
 
-        -v *docker-volume*:*container-volume*
+           -v docker-host-volume:/web  
 
-     - In the command line above, *-v /path-to-html-document* maps the *docker volume /web* to *container volume /scripts*.
+     - In the command line above, *-v /path-to-html-document* maps the *docker-host-volume /path-to-html-document* to *container volume /web*.
 
 2. Configure the **apache** (**Apache 2.2 + PHP-7**)
 
