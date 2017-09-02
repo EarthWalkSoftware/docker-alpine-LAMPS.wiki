@@ -47,14 +47,14 @@ The run script, **lamps-run**, creates and runs containers from each of the down
      - In the command line above, *-p 8000:80* maps the *docker host port 8000* to *container port 80*.  
 
    + **https Port**  
-     Set the **https** port by mapping a *docker host port* to *container port 80*
+     Set the **https** port by mapping a *docker host port* to *container port 443*
 
            -p docker-host-port:443  
 
      - In the command line above, *-p 8001:443* maps the *docker host port 8001* to *container port 443*.  
 
    + **Volume**  
-     Set the **Apache Document Volume** by mapping a docker host folder to *container volume /web*
+     Set the **Apache Document Volume** by mapping a docker host volume to *container volume /web*
 
            -v docker-host-volume:/web  
 
