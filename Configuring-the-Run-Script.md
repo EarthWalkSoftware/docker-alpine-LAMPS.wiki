@@ -115,7 +115,7 @@ The run script, **lamps-run**, creates and runs containers from each of the down
 ***
 4. Configure the **apache-svn** container (**Apache 2.2 + Subversion + WebDAV**).
 
-        docker run -d --name=apache-svn --restart unless-stopped -p 90:80 -v /path-to-subversion-folder:/svn  apache-svn:latest  
+        docker run -d --name=apache-svn --restart unless-stopped -p 90:80 -e SVN_REPO=project SVN_USER=user SVN_PASS=password SVN_HTML=svn.html -v /subversion-folder:/svn  apache-svn:latest  
 
    #### Goto [earthwalksoftware/alpine-svn](https://hub.docker.com/r/earthwalksoftware/alpine-svn/) for a complete discussion of the available options and settings.  
 
@@ -126,14 +126,7 @@ The run script, **lamps-run**, creates and runs containers from each of the down
 
            -p docker-host-port:80  
 
-     - In the command line above, *-p 80:80* maps the *docker host port 80* to *container port 80*.  
-
-   + **https Port**  
-     Set the **https** port by mapping a *docker host port* to *container port 80*
-
-           -p docker-host-port:443  
-
-     - In the command line above, *-p 443:443* maps the *docker host port 443* to *container port 443*.  
+     - In the command line above, *-p 90:80* maps the *docker host port 80* to *container port 80*.  
 
    + **Volume**  
      Set the **Apache Document Volume** by mapping a docker host folder to *container volume /web*
