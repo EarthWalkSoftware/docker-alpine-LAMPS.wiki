@@ -112,5 +112,34 @@ The run script, **lamps-run**, creates and runs containers from each of the down
 
      - In the command line above, *-e MARIADB_PASSWORD=user-password* assigns the string *user-password* to *container environment variable MARIADB_PASSWORD*.
 
+***
+4. Configure the **apache-svn** container (**Apache 2.2 + Subversion + WebDAV**).
+
+        docker run -d --name=apache-svn --restart unless-stopped -p 90:80 -v /path-to-subversion-folder:/svn  apache-svn:latest  
+
+   #### Goto [earthwalksoftware/alpine-svn](https://hub.docker.com/r/earthwalksoftware/alpine-svn/) for a complete discussion of the available options and settings.  
+
+   #### Minimum Option Settings
+
+   + **http Port**  
+     Set the **http** port by mapping a *docker host port* to *container port 80*
+
+           -p docker-host-port:80  
+
+     - In the command line above, *-p 80:80* maps the *docker host port 80* to *container port 80*.  
+
+   + **https Port**  
+     Set the **https** port by mapping a *docker host port* to *container port 80*
+
+           -p docker-host-port:443  
+
+     - In the command line above, *-p 443:443* maps the *docker host port 443* to *container port 443*.  
+
+   + **Volume**  
+     Set the **Apache Document Volume** by mapping a docker host folder to *container volume /web*
+
+           -v docker-host-volume:/web  
+
+     - In the command line above, *-v /path-to-html-document* maps the *docker-host-volume /path-to-html-document* to *container volume /web*.
 
 ***
