@@ -1,6 +1,6 @@
 ### Installing the LAMPS Scripts
 ***
-The **alpine-lamps** container can be downloaded and installed in the user's home folder (at **/home/user-name/bin**) with the following command:
+The **alpine-lamps** container can be downloaded and installed in the user's home folder (at /home/*user-name*/bin) with the following command:
 
     docker run --rm --name=lamps -e $(id -u):LUID -e $(id -g):LGID -v /home/$(id -u -n):/scripts  earthwalksoftware/alpine-lamps  
 
