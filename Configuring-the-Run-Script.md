@@ -25,7 +25,7 @@ The run script, **lamps-run**, creates and runs containers from each of the down
      - In the command line above, *-p 443:443* maps the *docker host port 443* to *container port 443*.  
 
    + **Volume**  
-     Set the **Apache Document Volume** by mapping a docker host folder to *container volume /web*
+     Set the **Apache Document Volume** by mapping a docker host volume to the *container volume /web*
 
            -v docker-host-volume:/web  
 
