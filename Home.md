@@ -22,4 +22,6 @@ Scripts are provided to uninstall, tag, and remove docker images and scripts to 
 All of the docker images are well documented and maintained on [Docker Hub](hub.docker.com), with the source maintained on [GitHub](github.com).  
 
 The use of [Alpine Linux](https://alpinelinux.org/) and [nimmis/alpine-micro](https://hub.docker.com/r/nimmis/alpine-micro/) containers keeps the docker image overhead to less than 600 MB.
-
+***
+Proceed to the next section titled [What It Provides](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/What-It-Provides).
+***
