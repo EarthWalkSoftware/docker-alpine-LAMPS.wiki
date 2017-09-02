@@ -9,7 +9,7 @@ This will pull down the **earthwalksoftware/alpine-lamps** image from [Docker Hu
     docker run --rm --name=lamps -e 0:LUID -e 0:LGID -v /usr/local:/scripts  earthwalksoftware/alpine-lamps
 
 This will pull down the **earthwalksoftware/alpine-lamps** image from [Docker Hub](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/hub.docker.com), create and run the lamps container, and install the lamps scripts as root in the **/usr/local/bin** folder.
-
+***
 #### In general...
 The general form of the command to pull the **earthwalksoftware/alpine-lamps** image and shape into a run-time container is:
 
