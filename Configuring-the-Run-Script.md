@@ -96,4 +96,21 @@ The run script, **lamps-run**, creates and runs containers from each of the down
 
            -e MARIADB_REMOTE_ROOT=yes  
 
-     - In the command line above, *-e MARIADB_REMOTE_ROOT=yes* assigns the string *yes* to *container environment variable MARIADB_REMOTE_ROOT*.
+     - In the command line above, *-e MARIADB_REMOTE_ROOT=yes* assigns the string *yes* to *container environment variable MARIADB_REMOTE_ROOT*.  The default value is *no*.
+
+   + **MARIADB_USER**  
+     Set the **user-name** by assigning the user's *login name*
+
+           -e MARIADB_USER=user-name  
+
+     - In the command line above, *-e MARIADB_USER=user-name* assigns the string *user-name* to *container environment variable MARIADB_USER*.
+
+   + **MARIADB_PASSWORD**  
+     Set the **user-password** by assigning the user's *password*
+
+           -e MARIADB_PASSWORD=user-password  
+
+     - In the command line above, *-e MARIADB_PASSWORD=user-password* assigns the string *user-password* to *container environment variable MARIADB_PASSWORD*.
+
+
+***
