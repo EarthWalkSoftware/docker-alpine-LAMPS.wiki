@@ -143,7 +143,8 @@ The run script, **lamps-run**, creates and runs containers from each of the down
 
            -e SVN_REPO=repository-name  
 
-     - In the command line above, *-e SVN_REPO=project* assigns the name *project* to *container environment variable SVN_REPO*.  If none is set, not repository will be created or selected automatically.
+     - In the command line above, *-e SVN_REPO=project* assigns the name *project* to *container environment variable SVN_REPO*.
+     - If ##SVN_REPO** is set, no repository will be created or selected automatically.
 
    + **SVN_USER**  
      Create/Modify a **svn-user** by assigning the name of the user
