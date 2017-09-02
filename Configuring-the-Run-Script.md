@@ -18,7 +18,7 @@ The run script, **lamps-run**, creates and runs containers from each of the down
      - In the command line above, *-p 80:80* maps the *docker host port 80* to *container port 80*.  
 
    + **https Port**  
-     Set the **https** port by mapping a *docker host port* to *container port 80*
+     Set the **https** port by mapping a *docker host port* to *container port 443*
 
            -p docker-host-port:443  
 
