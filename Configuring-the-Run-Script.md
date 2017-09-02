@@ -203,7 +203,7 @@ The run script, **lamps-run**, creates and runs containers from each of the down
 
      - In the command line above, *--link mariadb:db* links the *phpmyadmin-db db* to *container mariadb*.
      - This setting is *REQUIRED*.
-     - Options other linking are possible, check the source documentation.
+     - Options other than **link** are possible, check the source documentation.
 
    #### Environment Settings
 
@@ -216,5 +216,5 @@ The run script, **lamps-run**, creates and runs containers from each of the down
      - This password should be the same as **MARIADB_ROOT_PASSWORD**.
 
 ***
-
+#### Proceed to the [Installing, Running and Controlling LAMPS](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Configuring-the-Run-Script) section.
 ***
