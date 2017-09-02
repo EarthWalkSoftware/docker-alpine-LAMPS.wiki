@@ -129,20 +129,20 @@ The run script, **lamps-run**, creates and runs containers from each of the down
      - In the command line above, *-p 90:80* maps the *docker host port 80* to *container port 80*.  
 
    + **Volume**  
-     Set the **Apache Document Volume** by mapping a docker host folder to *container volume /web*
+     Set the **subversion-folder** by mapping a docker host folder to *container volume /svn*
 
-           -v docker-host-volume:/web  
+           -v docker-host-volume:/svn  
 
-     - In the command line above, *-v /path-to-html-document* maps the *docker-host-volume /path-to-html-document* to *container volume /web*.
+     - In the command line above, *-v /subversion-folder* maps the *docker-host-volume /subversion-folder* to *container volume /svn*.
 
    #### Environment Settings
 
    + **SVN_REPO**  
      Set the **svn-repository-name** by assigning the name of the repository to use/create
 
-           -e SVN_REPO+  
+           -e SVN_REPO=repository-name  
 
-     - In the command line above, *-e MARIADB_DATABASE=database-name* assigns the string *database-name* to *container environment variable MARIADB_DATABASE*.  If none is set, /data inside the docker container will be used for the db.
+     - In the command line above, *-e SVN_REPO=project* assigns the name *project* to *container environment variable SVN_REPO*.  If none is set, /data inside the docker container will be used for the db.
 
 
 ***
