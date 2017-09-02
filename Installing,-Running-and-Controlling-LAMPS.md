@@ -18,7 +18,7 @@ In the following, it assumed that the *LAMPS* scripts have been installed in the
 
   should show something like the following:
 
-        REPOSITORY            TAG                 IMAGE ID            CREATED             SIZE**
+        REPOSITORY            TAG                 IMAGE ID            CREATED             SIZE
         phpmyadmin            latest              3405a88394e3        8 days ago          111MB
         apache-svn            latest              141d20c87f49        2 weeks ago         19.3MB
         apache-php5           latest              882df83ab4d7        3 weeks ago         180MB
