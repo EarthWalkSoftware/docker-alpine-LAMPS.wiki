@@ -1,5 +1,5 @@
 ### What It Provides
-This image is used to build a docker container to install the following LAMPS scripts on the docker container host, providing utility and control scripts to install and manage LAMPS images and containers:
+**alpine-LAMPS** is used to build a docker container to install the following LAMPS scripts on the docker container host, and then to end and remove itself (leaving only the alpine-LAMPS docker image). The following scripts to control and manage LAMPS images and containers are installed:
 #### Utility Scripts
 - #### lamps-install
    Download, create localized images, and remove the original images.
