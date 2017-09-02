@@ -128,6 +128,7 @@ The run script, **lamps-run**, creates and runs containers from each of the down
 
      - In the command line above, *-p 90:80* maps the *docker host port 80* to *container port 80*.
      - If the **SVN_HTML** environment variable is *not* set, a listing of the *Subversion Repositories* in the specified /svn volume is produced from this port.  
+     - This setting is *REQUIRED* in order to communicate from an external host.
 
    + **Volume**  
      Set the **subversion-folder** by mapping a docker host folder to *container volume /svn*
@@ -135,6 +136,7 @@ The run script, **lamps-run**, creates and runs containers from each of the down
            -v docker-host-volume:/svn  
 
      - In the command line above, *-v /subversion-folder* maps the *docker-host-volume /subversion-folder* to *container volume /svn*.
+     - This setting is *REQUIRED*.
 
    #### Environment Settings
 
@@ -144,16 +146,19 @@ The run script, **lamps-run**, creates and runs containers from each of the down
            -e SVN_REPO=repository-name  
 
      - In the command line above, *-e SVN_REPO=project* assigns the name *project* to *container environment variable SVN_REPO*.
-     - If ##SVN_REPO** is set, no repository will be created or selected automatically.
+     - If **SVN_REPO** is set, no repository will be created or selected automatically.
+     - This setting is *OPTIONAL*.
 
    + **SVN_USER**  
      Create/Modify a **svn-user** by assigning the name of the user
 
            -e SVN_USER=user-name  
 
-     - In the command line above, *-e SVN_USER=user-name* assigns the *user-name* to *container environment variable SVN_USER*.  If the SVN_USER environment variable is set, 
-  + a new user *user-name* is added to the authorization directory;
-  + the SVN_PASS environment variable must be set, or this setting is ignored.
+     - In the command line above, *-e SVN_USER=user-name* assigns the *user-name* to *container environment variable SVN_USER*.  
+     - If the **SVN_USER** environment variable is set, 
+       + a new user *user-name* is added to the authorization directory;
+       + the **SVN_PASS** environment variable must be set, or this setting is ignored.
+     - This setting is *OPTIONAL*.
 
    + **SVN_PASS**  
      Create/Modify a **svn-password** by assigning the password
@@ -161,19 +166,10 @@ The run script, **lamps-run**, creates and runs containers from each of the down
            -e SVN_PASS=user-password  
 
      - In the command line above, *-e SVN_PASS=user-password* assigns the *user-password* to *container environment variable SVN_PASS*.  
-
-  If the SVN_PASS environment variable is **set**, 
-  + a new user *user-password* is added to the authorization directory;
-  + the SVN_USER environment variable must be set, or this setting is ignored.
-
-   + **SVN_USER**  
-     Create/Modify a **svn-user** by assigning the name of the user
-
-           -e SVN_USER=user-name  
-
-     - In the command line above, *-e SVN_USER=user-name* assigns the *user-name* to *container environment variable SVN_USER*.  If the SVN_USER environment variable is set, 
-  + a new user *user-name* is added to the authorization directory;
-  + the SVN_PASS environment variable must be set, or this setting is ignored.
+     - If the **SVN_PASS** environment variable is **set**, 
+       + a new user *user-password* is added to the authorization directory;
+       + the **SVN_USER** environment variable must be set, or this setting is ignored.
+     - This setting is *OPTIONAL*.
 
    + **SVN_HTML**  
      Set the path to a **svn-html-folder** by assigning the name of the html folder
@@ -181,79 +177,10 @@ The run script, **lamps-run**, creates and runs containers from each of the down
            -e SVN_HTML=svn-html-folder  
 
      - In the command line above, *-e SVN_HTML=svn-html-folder* assigns the *folder name* to *container environment variable SVN_HTML*.  
-
      - This setting is *OPTIONAL*.
 
 ***
-5. ### Configure the **apache-svn** container (**Apache 2.2 + Subversion + WebDAV**).
-
-        docker run -d --name=apache-svn --restart unless-stopped -p 90:80 -e SVN_REPO=project SVN_USER=user SVN_PASS=password SVN_HTML=svn.html -v /subversion-folder:/svn  apache-svn:latest  
-
-   #### Goto [earthwalksoftware/alpine-svn](https://hub.docker.com/r/earthwalksoftware/alpine-svn/) for a complete discussion of the available options and settings.  
-
-   #### Minimum Option Settings
-
-   + **http Port**  
-     Set the **http** port by mapping a *docker host port* to *container port 80*
-
-           -p docker-host-port:80  
-
-     - In the command line above, *-p 90:80* maps the *docker host port 80* to *container port 80*.  
-
-   + **Volume**  
-     Set the **subversion-folder** by mapping a docker host folder to *container volume /svn*
-
-           -v docker-host-volume:/svn  
-
-     - In the command line above, *-v /subversion-folder* maps the *docker-host-volume /subversion-folder* to *container volume /svn*.
-
-   #### Environment Settings
-
-   + **SVN_REPO**  
-     Set the **svn-repository-name** by assigning the name of the repository to use/create
-
-           -e SVN_REPO=repository-name  
-
-     - In the command line above, *-e SVN_REPO=project* assigns the name *project* to *container environment variable SVN_REPO*.  If none is set, not repository will be created or selected automatically.
-
-   + **SVN_USER**  
-     Create/Modify a **svn-user** by assigning the name of the user
-
-           -e SVN_USER=user-name  
-
-     - In the command line above, *-e SVN_USER=user-name* assigns the *user-name* to *container environment variable SVN_USER*.  If the SVN_USER environment variable is set, 
-  + a new user *user-name* is added to the authorization directory;
-  + the SVN_PASS environment variable must be set, or this setting is ignored.
-
-   + **SVN_PASS**  
-     Create/Modify a **svn-password** by assigning the password
-
-           -e SVN_PASS=user-password  
-
-     - In the command line above, *-e SVN_PASS=user-password* assigns the *user-password* to *container environment variable SVN_PASS*.  
-
-  If the SVN_PASS environment variable is **set**, 
-  + a new user *user-password* is added to the authorization directory;
-  + the SVN_USER environment variable must be set, or this setting is ignored.
-
-   + **SVN_USER**  
-     Create/Modify a **svn-user** by assigning the name of the user
-
-           -e SVN_USER=user-name  
-
-     - In the command line above, *-e SVN_USER=user-name* assigns the *user-name* to *container environment variable SVN_USER*.  If the SVN_USER environment variable is set, 
-  + a new user *user-name* is added to the authorization directory;
-  + the SVN_PASS environment variable must be set, or this setting is ignored.
-
-   + **SVN_HTML**  
-     Set the path to a **svn-html-folder** by assigning the name of the html folder
-
-           -e SVN_HTML=svn-html-folder  
-
-     - In the command line above, *-e SVN_HTML=svn-html-folder* assigns the *folder name* to *container environment variable SVN_HTML*.  
-
-     - This setting is *OPTIONAL*.
-
+5.
 ***
 6.
 ***
