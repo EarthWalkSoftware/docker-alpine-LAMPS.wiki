@@ -212,9 +212,9 @@ The run script, **lamps-run**, creates and runs containers from each of the down
 
            -e MYSQL_ROOT_PASSWORD=password  
 
-     - In the command line above, *-e MARIADB_ROOT_PASSWORD=password* assigns the string *password* to *container environment variable MARIADB_ROOT_PASSWORD*.
+     - In the command line above, *-e MYSQL_ROOT_PASSWORD=password* assigns the string *password* to *container environment variable MYSQL_ROOT_PASSWORD*.
      - This password should be the same as **MARIADB_ROOT_PASSWORD**.
 
 ***
-6.
+
 ***
