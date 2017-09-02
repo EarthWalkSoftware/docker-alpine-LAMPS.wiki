@@ -21,5 +21,5 @@ The container name option (**--name**) can be anything you want, or leave it off
   **group-id** = the group to install the scripts under;  
   **installation-root-path** = the root folder to install **bin/lamps-programs**  
 ***
-#### Proceed to the [Configuring the Run Script](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Configuring-the-Run-Script).
+#### Proceed to the [Configuring the Run Script](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Configuring-the-Run-Script) section.
 ***
