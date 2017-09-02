@@ -27,3 +27,4 @@
    Run (create and start) all *LAMPS* containers in the proper sequence and with the proper options and environment variables.
 ***
 Proceed to the section titled [Installing the LAMPS Scripts](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Installing-the-LAMPS-Scripts).
+***
