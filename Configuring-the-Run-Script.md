@@ -216,5 +216,5 @@ The run script, **lamps-run**, creates and runs containers from each of the down
      - This password should be the same as **MARIADB_ROOT_PASSWORD**.
 
 ***
-#### Proceed to the [Installing, Running and Controlling LAMPS](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Configuring-the-Run-Script) section.
+#### Proceed to the [Installing, Running and Controlling LAMPS](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Installing,-Running-and-Controlling-LAMPS) section.
 ***
