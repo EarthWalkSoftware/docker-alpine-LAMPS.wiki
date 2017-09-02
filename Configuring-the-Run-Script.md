@@ -2,7 +2,7 @@
 ***
 The run script, **lamps-run**, creates and runs containers from each of the downloaded images.  The containers that are created must be configured in the **lamps-run** script to set the run-time options.
 ***
-1. ### Configure the **apache** container (**Apache 2.2 + PHP-7**).
+1. ### Configure the *apache* container (*Apache 2.2 + PHP-7*).
 
         docker run -d --name=apache --restart unless-stopped -p 80:80 -p 443:443 -v /path-to-html-document:/web  apache-php7:latest  
 
@@ -31,7 +31,7 @@ The run script, **lamps-run**, creates and runs containers from each of the down
 
      - In the command line above, *-v /path-to-html-document* maps the *docker-host-volume /path-to-html-document* to *container volume /web*.
 ***
-2. Configure the **apache-php5** container (**Apache 2.2 + PHP-5**).
+2. ### Configure the *apache-php5* container (*Apache 2.2 + PHP-5*).
 
         docker run -d --name=apache-php5 --restart unless-stopped -p 8000:80 -p 8001:443 -v /path-to-html-document:/web  apache-php5:latest  
 
@@ -60,7 +60,7 @@ The run script, **lamps-run**, creates and runs containers from each of the down
 
      - In the command line above, *-v /path-to-html-document* maps the *docker-host-volume /path-to-html-document* to *container volume /web*.
 ***
-3.Configure the **mariadb** (**MariaDB**) container.
+3. ### Configure the *mariadb* (*MariaDB*) container.
 
        docker run -d --name=mariadb --restart unless-stopped -p 3306:3306 -e MARIADB_DATABASE=database-name -e MARIADB_ROOT_PASSWORD=password -e MARIADB_REMOTE_ROOT=yes -e MARIADB_USER=user-name -e MARIADB_PASSWORD=user-password -v /home/user-name/mariadb:/data mariadb:latest  
 
@@ -113,7 +113,7 @@ The run script, **lamps-run**, creates and runs containers from each of the down
      - In the command line above, *-e MARIADB_PASSWORD=user-password* assigns the string *user-password* to *container environment variable MARIADB_PASSWORD*.
 
 ***
-4. Configure the **apache-svn** container (**Apache 2.2 + Subversion + WebDAV**).
+4. ### Configure the *apache-svn* container (*Apache 2.2 + Subversion + WebDAV*).
 
         docker run -d --name=apache-svn --restart unless-stopped -p 90:80 -e SVN_REPO=project SVN_USER=user SVN_PASS=password SVN_HTML=svn.html -v /subversion-folder:/svn  apache-svn:latest  
 
@@ -126,7 +126,8 @@ The run script, **lamps-run**, creates and runs containers from each of the down
 
            -p docker-host-port:80  
 
-     - In the command line above, *-p 90:80* maps the *docker host port 80* to *container port 80*.  
+     - In the command line above, *-p 90:80* maps the *docker host port 80* to *container port 80*.
+     - If the **SVN_HTML** environment variable is *not* set, a listing of the *Subversion Repositories* in the specified /svn volume is produced from this port.  
 
    + **Volume**  
      Set the **subversion-folder** by mapping a docker host folder to *container volume /svn*
@@ -183,7 +184,7 @@ The run script, **lamps-run**, creates and runs containers from each of the down
      - This setting is *OPTIONAL*.
 
 ***
-5.Configure the **apache-svn** container (**Apache 2.2 + Subversion + WebDAV**).
+5. ### Configure the **apache-svn** container (**Apache 2.2 + Subversion + WebDAV**).
 
         docker run -d --name=apache-svn --restart unless-stopped -p 90:80 -e SVN_REPO=project SVN_USER=user SVN_PASS=password SVN_HTML=svn.html -v /subversion-folder:/svn  apache-svn:latest  
 
