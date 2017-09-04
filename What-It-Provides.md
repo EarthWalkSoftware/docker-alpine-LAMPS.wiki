@@ -24,7 +24,9 @@
 - #### lamps-restart
    Restart all *LAMPS* containers
 - #### lamps-run
-   Run (create and start) all *LAMPS* containers in the proper sequence and with the proper options and environment variables.
+   Run (create and start) all *LAMPS* containers in the proper sequence and with the proper options and environment variables.  Uses the following configuration file:
+   + #### lamps-run-settings  
+
 ***
 Proceed to the section titled [Installing the LAMPS Scripts](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Installing-the-LAMPS-Scripts).
 ***
