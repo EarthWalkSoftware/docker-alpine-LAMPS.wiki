@@ -2,7 +2,7 @@
 ***
 ### This section discusses the *LAMPS* scripts and their purpose.  
 
-In the following, it assumed that the *LAMPS* scripts have been installed in the **/usr/local/bin** directory on a Linux host.
+In the following, it assumed that the *LAMPS* scripts have been installed in the **/usr/local/bin** directory on the docker _host_.
   + also-known-as **the LAMPS directory**.
 ***
 ### Installing the *LAMPS* docker images.  
