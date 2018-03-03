@@ -1,6 +1,7 @@
-### LAMPS (Linux-Apache-Mariadb-Php-Subversion) 
-### in a group of [Alpine Linux](https://alpinelinux.org/) [docker](https://www.docker.com/) images
-____
+### EarthWalkSoftware/LAMPS  
+____  
+#### Linux-Apache-Mariadb-Php-Subversion (LAMPS) in using [Alpine Linux](https://alpinelinux.org/) [docker](https://www.docker.com/) images
+
 The purpose of the **earthwalksoftware/alpine-LAMPS** project is to provide a quick and reliable way to install **LAMPS** systems.  The plug-in architecture of [Docker](https://www.docker.com/) makes it possible to scale the installation to meet the needs of the user.
 
 The alpine-LAMPS repository contains a group of shell scripts designed to install, setup and maintain a "latest" version of a LAMPS (Linux-Apache-MariaDB-Php-Subversion) server.  The following [docker](https://www.docker.com/)-based [Alpine Linux](https://alpinelinux.org/) images will be installed on a Linux host:
@@ -23,5 +24,5 @@ All of the docker images are well documented and maintained on [Docker Hub](hub.
 
 The use of [Alpine Linux](https://alpinelinux.org/) and [nimmis/alpine-micro](https://hub.docker.com/r/nimmis/alpine-micro/) containers keeps the docker image overhead to less than 600 MB.
 ***
-Proceed to the next section titled [What It Provides](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/What-It-Provides).
+Proceed to the next section titled [alpine-LAMPS](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/alpine-LAMPS) for an overview of **earthwalksoftware/alpine-LAMPS**.
 ***
