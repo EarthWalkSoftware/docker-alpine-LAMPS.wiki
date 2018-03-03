@@ -1,6 +1,6 @@
 ### EarthWalkSoftware/LAMPS  
 ____  
-#### Linux-Apache-Mariadb-Php-Subversion (LAMPS) in using [Alpine Linux](https://alpinelinux.org/) [docker](https://www.docker.com/) images
+#### Linux-Apache-Mariadb-Php-Subversion (LAMPS) using [Alpine Linux](https://alpinelinux.org/) [docker](https://www.docker.com/) images
 
 The purpose of the **earthwalksoftware/alpine-LAMPS** project is to provide a quick and reliable way to install **LAMPS** systems.  The plug-in architecture of [Docker](https://www.docker.com/) makes it possible to scale the installation to meet the needs of the user.
 
