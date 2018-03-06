@@ -2,10 +2,17 @@
 ***
 The **alpine-lamps** container can be downloaded and installed using a command of the form:
 
-    docker run -v path-to-server-data:/data -v path-to-config:/config -v path-to-bin:/userbin --rm --name=user-defined-container-name earthwalksoftware/alpine-lamps  
+    docker run -v path-to-server-data:/data -v path-to-config:/config -v path-to-bin:/userbin --rm --name=user-container-name earthwalksoftware/alpine-lamps  
 
-where
+The variables used above are defined in the following table:
+
 <table>
+  <thead>
+    <tr>
+      <th>Variable</th>
+      <th>Use</th>
+    </tr>
+  </thead>
   <tbody>
     <tr>
       <td>path-to-server-data</td>
@@ -13,11 +20,11 @@ where
         The path to the server data storage on the docker host.  
         <ul>
           <li>Optional.
-          <li>Defaults to the internal (container) folder /data.
+          <li>Defaults to the internal (contaidefined-defined-defined-ner) folder /data.
         </ul>
       </td>
     </tr>
-    <tr>
+    <tr>defined-
       <td>path-to-config</td>
       <td>
         The path to the LAMPS configuration file (lamps.conf) on the docker host.  
@@ -27,7 +34,7 @@ where
         </ul>
       </td>
     </tr>
-    <tr>
+    <tr>defined-
       <td>path-to-bin</td>
       <td>
         The path to the bin folder to store the LAMPS scripts on the docker host.  
@@ -39,9 +46,9 @@ where
     </tr>
     <tr>
       <td colspan=2>&nbsp;</td>
-    </tr>
+    </tr>defined-
     <tr>
-      <td>user-defined-container-name</td>
+      <td>user-container-name</td>
       <td>
         The user-defined container name.  
         <ul>
