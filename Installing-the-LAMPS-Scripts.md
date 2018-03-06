@@ -1,10 +1,65 @@
 ### Installing the LAMPS Scripts
 ***
-The **alpine-lamps** container can be downloaded and installed in the user's home folder (at /home/*user-name*/bin) with the following command:
+The **alpine-lamps** container can be downloaded and installed using a command of the form:
 
-    docker run --rm --name=lamps -e LUID=$(id -u) -e LGID=$(id -g) -v /var/data/:/data -v $HOME/lamps/:/config -v $HOME:/scripts  earthwalksoftware/alpine-lamps  
+    docker run -v path-to-server-data:/data -v path-to-config:/config -v path-to-bin:/userbin --rm --name=user-defined-container-name earthwalksoftware/alpine-lamps  
 
-This will pull down the **earthwalksoftware/alpine-lamps** image from [Docker Hub](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/hub.docker.com), create and run the lamps container, and install the lamps scripts in the user's **bin** folder of the indicated location (/home/*user-name*/bin).
+where
+<table>
+  <tbody>
+    <tr>
+      <td>path-to-server-data</td>
+      <td>
+        The path to the server data storage on the docker host.  
+        <ul>
+          <li>Optional.
+          <li>Defaults to the internal (container) folder /data.
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>path-to-config</td>
+      <td>
+        The path to the LAMPS configuration file (lamps.conf) on the docker host.  
+        <ul>
+          <li>Required.
+          <li>No Default.
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>path-to-bin</td>
+      <td>
+        The path to the bin folder to store the LAMPS scripts on the docker host.  
+        <ul>
+           <li>Required.
+           <li>Defaults to ${HOME}/bin in the container.
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td colspan=2>&nbsp;</td>
+    </tr>
+    <tr>
+      <td>user-defined-container-name</td>
+      <td>
+        The user-defined container name.  
+        <ul>
+           <li>Optional.
+           <li>Defaults to a really stupid random name that's hard to type.
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>  
+
+For example, the following statement
+
+    docker run -v ${HOME}/lamps:/data -v ${HOME}/.config/docker/lamps:/config -v ${HOME}/bin:/userbin --rm --name=lamps earthwalksoftware/alpine-lamps  
+
+will run the lamps container, install the lamps scripts in the user's **bin** folder, setup the data location for each server to the user's **lamps** folder, and copy the LAMPS configuration file to the user's **.config/docker/lamps** folder.
+
+____  
 
 It will also set the **LAMPS_DATA** environment variable to the value in **LDATA** (*/var/data*) and store it in the *lamps-run-settings* file, to indicate where the *LAMPS* data files for each container can be found.
 
