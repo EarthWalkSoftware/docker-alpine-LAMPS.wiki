@@ -6,6 +6,7 @@ The **alpine-lamps** container can be downloaded and installed using a command o
 
 The variables used above are defined in the following table:  
 
+
 <table>
   <thead>
     <tr>
