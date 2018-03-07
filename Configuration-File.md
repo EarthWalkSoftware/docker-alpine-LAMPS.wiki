@@ -26,22 +26,22 @@ ____
     <thead>
         <tr>
             <th colspan=2>
-                LAMPS Scripts in /userbin
+                LAMPS Scripts Configuration File
             </th>
         </tr>
         <tr>
             <th>
-                Script
+                Field Name
             </th>
             <th>
-                Use
+                Value
             </th>
         </tr>
     </thead>
     <tbody>
         <tr>
             <td>
-                lamps-restart
+                LAMPS_USER_NAME
             </td>
             <td>
               Restarts all stopped LAMPS containers.
@@ -49,15 +49,20 @@ ____
         </tr>
         <tr>
             <td>
-                lamps-run
+                LAMPS_USER_PASS
             </td>
             <td>
               Creates and starts all LAMPS containers.
             </td>
         </tr>
         <tr>
+            <td COLSPAN=2>
+                &nbsp;
+            </td>
+        </tr>
+        <tr>
             <td>
-                lamps-start
+                LAMPS_APACHE_HTTP
             </td>
             <td>
               Starts all stopped LAMPS containers.
@@ -65,7 +70,91 @@ ____
         </tr>
         <tr>
             <td>
-                lamps-stop
+                LAMPS_APACHE_HTTPS
+            </td>
+            <td>
+              Stops all running LAMPS containers.
+            </td>
+        </tr>
+        <tr>
+            <td COLSPAN=2>
+                &nbsp;
+            </td>
+        </tr>
+        <tr>
+            <td>
+                LAMPS_APACHE_5_HTTP
+            </td>
+            <td>
+              Starts all stopped LAMPS containers.
+            </td>
+        </tr>
+        <tr>
+            <td>
+                LAMPS_APACHE_5_HTTPS
+            </td>
+            <td>
+              Stops all running LAMPS containers.
+            </td>
+        </tr>
+        <tr>
+            <td COLSPAN=2>
+                &nbsp;
+            </td>
+        </tr>
+        <tr>
+            <td>
+                LAMPS_SVN_HTTP
+            </td>
+            <td>
+              Stops all running LAMPS containers.
+            </td>
+        </tr>
+        <tr>
+            <td COLSPAN=2>
+                &nbsp;
+            </td>
+        </tr>
+        <tr>
+            <td>
+                LAMPS_MARIADB
+            </td>
+            <td>
+              Starts all stopped LAMPS containers.
+            </td>
+        </tr>
+        <tr>
+            <td>
+                LAMPS_DB
+            </td>
+            <td>
+              Stops all running LAMPS containers.
+            </td>
+        </tr>
+        <tr>
+            <td>
+                LAMPS_ROOT
+            </td>
+            <td>
+              Starts all stopped LAMPS containers.
+            </td>
+        </tr>
+        <tr>
+            <td>
+                LAMPS_ROOT_PASS
+            </td>
+            <td>
+              Stops all running LAMPS containers.
+            </td>
+        </tr>
+        <tr>
+            <td COLSPAN=2>
+                &nbsp;
+            </td>
+        </tr>
+        <tr>
+            <td>
+                LAMPS_PHPMYADMIN
             </td>
             <td>
               Stops all running LAMPS containers.
