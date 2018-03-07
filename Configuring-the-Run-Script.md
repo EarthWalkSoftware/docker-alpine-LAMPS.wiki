@@ -1,4 +1,4 @@
-### Manually Configuring the *Run* Script
+### Manual Configuration
 ***
 The run script, **lamps-run**, creates and runs containers from each of the downloaded images.  The containers that are created must be configured in the **lamps-run** script to set the run-time options.
 ***
