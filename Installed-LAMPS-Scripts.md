@@ -80,7 +80,7 @@ The following **LAMPS** _utility_ scripts can be found in the sub-folder named *
                 lamps-init
             </td>
             <td>
-              Initalizes (creates and starts) all localized LAMPS containers.
+              Creates and starts all LAMPS containers from localized LAMPS images.
             </td>
         </tr>
         <tr>
