@@ -80,7 +80,7 @@ The following **LAMPS** _utility_ scripts can be found in the sub-folder named *
                 lamps-init
             </td>
             <td>
-              Restarts all stopped LAMPS containers.
+              Initalizes (creates and starts) all localized LAMPS containers.
             </td>
         </tr>
         <tr>
@@ -88,7 +88,7 @@ The following **LAMPS** _utility_ scripts can be found in the sub-folder named *
                 lamps-install
             </td>
             <td>
-              Creates and starts all LAMPS containers.
+              Downloads and localizes (re-tags) all LAMPS images.
             </td>
         </tr>
         <tr>
@@ -96,7 +96,7 @@ The following **LAMPS** _utility_ scripts can be found in the sub-folder named *
                 lamps-pull
             </td>
             <td>
-              Starts all stopped LAMPS containers.
+              Pulls all required original LAMPS images.
             </td>
         </tr>
         <tr>
@@ -104,7 +104,7 @@ The following **LAMPS** _utility_ scripts can be found in the sub-folder named *
                 lamps-rm
             </td>
             <td>
-              Stops all running LAMPS containers.
+              Removes all stopped LAMPS containers.
             </td>
         </tr>
         <tr>
@@ -112,7 +112,7 @@ The following **LAMPS** _utility_ scripts can be found in the sub-folder named *
                 lamps-rmi
             </td>
             <td>
-              Stops all running LAMPS containers.
+              Removes all unassigned, localized LAMPS images.
             </td>
         </tr>
         <tr>
@@ -120,7 +120,7 @@ The following **LAMPS** _utility_ scripts can be found in the sub-folder named *
                 lamps-rmipulls
             </td>
             <td>
-              Stops all running LAMPS containers.
+              Removes all original LAMPS images.
             </td>
         </tr>
         <tr>
@@ -128,7 +128,7 @@ The following **LAMPS** _utility_ scripts can be found in the sub-folder named *
                 lamps-tag
             </td>
             <td>
-              Stops all running LAMPS containers.
+              Localizes (re-tags) all original LAMPS images.
             </td>
         </tr>
         <tr>
@@ -136,7 +136,7 @@ The following **LAMPS** _utility_ scripts can be found in the sub-folder named *
                 lamps-uninstall
             </td>
             <td>
-              Stops all running LAMPS containers.
+              Uninstalls all unassigned, localized LAMPS images.
             </td>
         </tr>
     </tbody>
