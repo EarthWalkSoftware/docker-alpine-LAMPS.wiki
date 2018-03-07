@@ -1,6 +1,6 @@
 ## Installed LAMPS Scripts
 
-The following LAMPS scripts should have been installed in the _docker host_ directory mapped to **/userbin** _docker containter_ directory (e.g. - ${HOME}/bin):  
+The following **LAMPS** scripts should have been installed in the _docker host_ directory mapped to **/userbin** _docker containter_ directory (e.g. - ${HOME}/bin):  
 
 <table>
     <thead>
@@ -56,7 +56,7 @@ The following LAMPS scripts should have been installed in the _docker host_ dire
 
 ____  
 
-The following LAMPS scripts should have been installed in the _docker host_ directory mapped to **/userbin** _docker containter_ directory (e.g. - ${HOME}/bin):  
+The following **LAMPS** _utility_ scripts can be found in the sub-folder named **utils** in the _docker host_ directory mapped to **/userbin** _docker containter_ directory (e.g. - ${HOME}/bin/utils):  
 
 <table>
     <thead>
