@@ -146,9 +146,6 @@ The following **LAMPS** _utility_ scripts can be found in the sub-folder named *
 
 ____  
 
-Proceed to [Configuring the Run Script](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Configuring-the-Run-Script),  
+Proceed to [Configuring the Run Script](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Configuring-the-Run-Script), or return to [Installing the LAMPS Scripts](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Installing-the-LAMPS-Scripts).  
 
-or  
-
-Return to []().  
 
