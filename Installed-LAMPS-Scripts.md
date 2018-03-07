@@ -77,7 +77,7 @@ The following **LAMPS** _utility_ scripts can be found in the sub-folder named *
     <tbody>
         <tr>
             <td>
-                lamps-restart
+                lamps-init
             </td>
             <td>
               Restarts all stopped LAMPS containers.
@@ -85,7 +85,7 @@ The following **LAMPS** _utility_ scripts can be found in the sub-folder named *
         </tr>
         <tr>
             <td>
-                lamps-run
+                lamps-install
             </td>
             <td>
               Creates and starts all LAMPS containers.
@@ -93,7 +93,7 @@ The following **LAMPS** _utility_ scripts can be found in the sub-folder named *
         </tr>
         <tr>
             <td>
-                lamps-start
+                lamps-pull
             </td>
             <td>
               Starts all stopped LAMPS containers.
@@ -101,7 +101,39 @@ The following **LAMPS** _utility_ scripts can be found in the sub-folder named *
         </tr>
         <tr>
             <td>
-                lamps-stop
+                lamps-rm
+            </td>
+            <td>
+              Stops all running LAMPS containers.
+            </td>
+        </tr>
+        <tr>
+            <td>
+                lamps-rmi
+            </td>
+            <td>
+              Stops all running LAMPS containers.
+            </td>
+        </tr>
+        <tr>
+            <td>
+                lamps-rmipulls
+            </td>
+            <td>
+              Stops all running LAMPS containers.
+            </td>
+        </tr>
+        <tr>
+            <td>
+                lamps-tag
+            </td>
+            <td>
+              Stops all running LAMPS containers.
+            </td>
+        </tr>
+        <tr>
+            <td>
+                lamps-uninstall
             </td>
             <td>
               Stops all running LAMPS containers.
