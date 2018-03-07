@@ -25,7 +25,7 @@ The variables used above are defined in the following table:
         </ul>
       </td>
     </tr>
-    <tr>defined-
+    <tr>
       <td>path-to-config</td>
       <td>
         The path to the LAMPS configuration file (lamps.conf) on the docker host.  
@@ -35,7 +35,7 @@ The variables used above are defined in the following table:
         </ul>
       </td>
     </tr>
-    <tr>defined-
+    <tr>
       <td>path-to-bin</td>
       <td>
         The path to the bin folder to store the LAMPS scripts on the docker host.  
@@ -47,7 +47,7 @@ The variables used above are defined in the following table:
     </tr>
     <tr>
       <td colspan=2>&nbsp;</td>
-    </tr>defined-
+    </tr>
     <tr>
       <td>user-container-name</td>
       <td>
@@ -68,6 +68,7 @@ For example, the following statement
 will run the lamps container, install the lamps scripts in the user's **bin** folder, setup the data location for each server to the user's **lamps** folder, and copy the LAMPS configuration file to the user's **.config/docker/lamps** folder.
 
 ____  
+#### Docker User Namespaces (a.k.a. Subordinate uid/gid)  
 
 It will also set the **LAMPS_DATA** environment variable to the value in **LDATA** (*/var/data*) and store it in the *lamps-run-settings* file, to indicate where the *LAMPS* data files for each container can be found.
 
