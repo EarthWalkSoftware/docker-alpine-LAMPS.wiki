@@ -1,0 +1,2 @@
+### The LAMPS Configuration File  
+
