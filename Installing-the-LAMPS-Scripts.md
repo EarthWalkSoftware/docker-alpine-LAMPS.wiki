@@ -1,5 +1,14 @@
 ### Installing the LAMPS Scripts
 ***
+#### Docker User Namespaces (a.k.a. Subordinate uid/gid)  
+
+The examples below assume that the **docker host** has been setup to use _Docker User Namespaces_.  If your **docker host** has not been setup this way (refer to [Install Docker CE on Debian 9](https://github.com/EarthWalkSoftware/earthwalksoftware.github.io/wiki/Install-Docker-CE-on-Debian-9)), you **must** add the _LUID_ and _LGID_ environment variables to the example docker run commands
+
+    -e LUID=$(id -u) -e LGID=$(id -g) 
+
+to set the _LUID_ and _LGID_ environment variables to the proper _user id_ and _group id_, respectively. 
+
+____  
 The **alpine-lamps** container can be downloaded and installed using a command of the form:
 
     docker run -v path-to-server-data:/data -v path-to-config:/config -v path-to-bin:/userbin --rm --name=user-container-name earthwalksoftware/alpine-lamps  
@@ -66,13 +75,6 @@ For example, the following statement
     docker run -v ${HOME}/lamps:/data -v ${HOME}/.config/docker/lamps:/config -v ${HOME}/bin:/userbin --rm --name=lamps earthwalksoftware/alpine-lamps  
 
 will run the lamps container, install the lamps scripts in the user's **bin** folder, setup the data location for each server to the user's **lamps** folder, and copy the LAMPS configuration file to the user's **.config/docker/lamps** folder.
-
-____  
-#### Docker User Namespaces (a.k.a. Subordinate uid/gid)  
-
-The example above assumes that the **docker host** has been setup to use _Docker User Namespaces_.  If your **docker host** has not been setup this way (refer to ....), you **must** set the _LUID_ and _LGID_ environment variables to the proper _user id_ and _group id_, respectively. 
-
-    docker run -e LUID=$(id -u) -e LGID=$(id -g) -v ${HOME}/lamps:/data -v ${HOME}/.config/docker/lamps:/config -v ${HOME}/bin:/userbin --rm --name=lamps earthwalksoftware/alpine-lamps
 
 ____  
 #### Proceed to [Configuring the Run Script](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Configuring-the-Run-Script).
