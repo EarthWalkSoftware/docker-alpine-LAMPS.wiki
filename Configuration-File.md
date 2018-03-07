@@ -18,3 +18,7 @@
 
     LAMPS_PHPMYADMIN=9000  
 
+____  
+
+#### Configuration File Definitions  
+
