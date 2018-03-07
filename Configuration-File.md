@@ -22,3 +22,55 @@ ____
 
 #### Configuration File Definitions  
 
+<table>
+    <thead>
+        <tr>
+            <th colspan=2>
+                LAMPS Scripts in /userbin
+            </th>
+        </tr>
+        <tr>
+            <th>
+                Script
+            </th>
+            <th>
+                Use
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                lamps-restart
+            </td>
+            <td>
+              Restarts all stopped LAMPS containers.
+            </td>
+        </tr>
+        <tr>
+            <td>
+                lamps-run
+            </td>
+            <td>
+              Creates and starts all LAMPS containers.
+            </td>
+        </tr>
+        <tr>
+            <td>
+                lamps-start
+            </td>
+            <td>
+              Starts all stopped LAMPS containers.
+            </td>
+        </tr>
+        <tr>
+            <td>
+                lamps-stop
+            </td>
+            <td>
+              Stops all running LAMPS containers.
+            </td>
+        </tr>
+    </tbody>
+</table>  
+
