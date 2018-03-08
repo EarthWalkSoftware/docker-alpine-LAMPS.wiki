@@ -1,5 +1,7 @@
 ### The LAMPS Configuration File  
 
+    LAMPS_DATA=/data
+
     LAMPS_APACHE_HTTP=80
     LAMPS_APACHE_HTTPS=443
 
@@ -41,6 +43,25 @@ The following fields are defined within the **lamps.conf** configuration file an
         </tr>
     </thead>
     <tbody>
+        <tr>
+            <td>
+               all containers
+            </td>
+            <td>
+                LAMPS_DATA
+            </td>
+            <td>
+              location of permanent storage on the docker host
+              <ul>
+                <li>Defaults to /data
+              </ul>
+            </td>
+        </tr>
+        <tr>
+            <td COLSPAN=3>
+                &nbsp;
+            </td>
+        </tr>
         <tr>
             <td>
                apache
