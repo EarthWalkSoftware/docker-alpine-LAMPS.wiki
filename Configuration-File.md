@@ -136,7 +136,7 @@ The following fields are defined within the **lamps.conf** configuration file an
             <td>
                 mariadb HTTP port number.
                 <ul>
-                    <li>Defaults to 90
+                    <li>Defaults to 3306
                 </ul>
             </td>
         </tr>
@@ -197,7 +197,7 @@ The following fields are defined within the **lamps.conf** configuration file an
             <td>
                 phpmyadmin HTTP port number.
                 <ul>
-                    <li>Defaults to 90
+                    <li>Defaults to 9000
                 </ul>
             </td>
         </tr>
