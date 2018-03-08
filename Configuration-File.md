@@ -22,6 +22,8 @@ ____
 
 #### Configuration File Definitions  
 
+The following fields are defined within the **lamps.conf** configuration file and are applied by the _lamps-run_ and _lamps-init_ scripts.
+
 <table>
     <thead>
         <tr>
