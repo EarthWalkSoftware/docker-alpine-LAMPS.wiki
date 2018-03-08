@@ -134,7 +134,10 @@ The following fields are defined within the **lamps.conf** configuration file an
                 LAMPS_MARIADB
             </td>
             <td>
-              Starts all stopped LAMPS containers.
+                mariadb HTTP port number.
+                <ul>
+                    <li>Defaults to 90
+                </ul>
             </td>
         </tr>
         <tr>
@@ -145,7 +148,10 @@ The following fields are defined within the **lamps.conf** configuration file an
                 LAMPS_DB
             </td>
             <td>
-              Stops all running LAMPS containers.
+                mariadb default database name.
+                <ul>
+                    <li>Defaults to "db"
+                </ul>
             </td>
         </tr>
         <tr>
@@ -156,7 +162,10 @@ The following fields are defined within the **lamps.conf** configuration file an
                 LAMPS_ROOT
             </td>
             <td>
-              Starts all stopped LAMPS containers.
+                mariadb Root access allowed.
+                <ul>
+                    <li>Defaults to "yes"
+                </ul>
             </td>
         </tr>
         <tr>
@@ -167,7 +176,10 @@ The following fields are defined within the **lamps.conf** configuration file an
                 LAMPS_ROOT_PASS
             </td>
             <td>
-              Stops all running LAMPS containers.
+                mariadb root password.
+                <ul>
+                    <li>Defaults to empty.
+                </ul>
             </td>
         </tr>
         <tr>
@@ -183,7 +195,10 @@ The following fields are defined within the **lamps.conf** configuration file an
                 LAMPS_PHPMYADMIN
             </td>
             <td>
-              Stops all running LAMPS containers.
+                phpmyadmin HTTP port number.
+                <ul>
+                    <li>Defaults to 90
+                </ul>
             </td>
         </tr>
     </tbody>
