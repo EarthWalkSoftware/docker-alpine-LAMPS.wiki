@@ -103,7 +103,7 @@ The following fields are defined within the **lamps.conf** configuration file an
             </td>
         </tr>
         <tr>
-            <td COLSPAN=2>
+            <td COLSPAN=3>
                 &nbsp;
             </td>
         </tr>
@@ -122,7 +122,7 @@ The following fields are defined within the **lamps.conf** configuration file an
             </td>
         </tr>
         <tr>
-            <td COLSPAN=2>
+            <td COLSPAN=3>
                 &nbsp;
             </td>
         </tr>
@@ -183,7 +183,7 @@ The following fields are defined within the **lamps.conf** configuration file an
             </td>
         </tr>
         <tr>
-            <td COLSPAN=2>
+            <td COLSPAN=3>
                 &nbsp;
             </td>
         </tr>
