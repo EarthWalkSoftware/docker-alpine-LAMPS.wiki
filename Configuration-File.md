@@ -43,27 +43,6 @@ The following fields are defined within the **lamps.conf** configuration file an
     <tbody>
         <tr>
             <td>
-                LAMPS_USER_NAME
-            </td>
-            <td>
-              Restarts all stopped LAMPS containers.
-            </td>
-        </tr>
-        <tr>
-            <td>
-                LAMPS_USER_PASS
-            </td>
-            <td>
-              Creates and starts all LAMPS containers.
-            </td>
-        </tr>
-        <tr>
-            <td COLSPAN=2>
-                &nbsp;
-            </td>
-        </tr>
-        <tr>
-            <td>
                 LAMPS_APACHE_HTTP
             </td>
             <td>
