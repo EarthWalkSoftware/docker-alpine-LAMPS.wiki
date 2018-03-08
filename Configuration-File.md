@@ -2,6 +2,9 @@
 
     LAMPS_DATA=/data
 
+    LAMPS_USER_NAME=root
+    LAMPS_USER_PASS=""
+
     LAMPS_APACHE_HTTP=80
     LAMPS_APACHE_HTTPS=443
 
@@ -55,6 +58,41 @@ The following fields are defined within the **lamps.conf** configuration file an
               <ul>
                 <li>Defaults to /data
               </ul>
+            </td>
+        </tr>
+        <tr>
+            <td COLSPAN=3>
+                &nbsp;
+            </td>
+        </tr>
+        <tr>
+            <td>
+               apache-svn,  
+               mariadb
+            </td>
+            <td>
+                LAMPS_USER_NAME
+            </td>
+            <td>
+              User name to create a new SVN and/or MARIADB database
+              <ul>
+                <li>Defaults to root
+              </ul>
+            </td>
+        </tr>
+        <tr>
+            <td>
+               apache-svn,  
+               mariadb
+            </td>
+            <td>
+                LAMPS_USER_PASS
+            </td>
+            <td>
+                User password to create a new SVN and/or MARIADB database
+                <ul>
+                    <li>Defaults to 443
+                </ul>
             </td>
         </tr>
         <tr>
