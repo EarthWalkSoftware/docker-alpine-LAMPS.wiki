@@ -30,6 +30,9 @@ The following fields are defined within the **lamps.conf** configuration file an
         </tr>
         <tr>
             <th>
+                Container Name
+            </th>
+            <th>
                 Field Name
             </th>
             <th>
@@ -40,39 +43,63 @@ The following fields are defined within the **lamps.conf** configuration file an
     <tbody>
         <tr>
             <td>
+               apache
+            </td>
+            <td>
                 LAMPS_APACHE_HTTP
             </td>
             <td>
-              Starts all stopped LAMPS containers.
+              apache HTTP port number
+              <ul>
+                <li>Defaults to 80
+              </ul>
             </td>
         </tr>
         <tr>
+            <td>
+                apache
+            </td>
             <td>
                 LAMPS_APACHE_HTTPS
             </td>
             <td>
-              Stops all running LAMPS containers.
+                apache HTTPS port number
+                <ul>
+                    <li>Defaults to 443
+                </ul>
             </td>
         </tr>
         <tr>
-            <td COLSPAN=2>
+            <td COLSPAN=3>
                 &nbsp;
             </td>
         </tr>
         <tr>
+            <td>
+               apache-php5
+            </td>
             <td>
                 LAMPS_APACHE_5_HTTP
             </td>
             <td>
-              Starts all stopped LAMPS containers.
+                apache-php5 HTTP port number
+                <ul>
+                    <li>Defaults to 8000
+                </ul>
             </td>
         </tr>
         <tr>
+            <td>
+               apache-php5
+            </td>
             <td>
                 LAMPS_APACHE_5_HTTPS
             </td>
             <td>
-              Stops all running LAMPS containers.
+                apache-php5 HTTPS port number
+                <ul>
+                    <li>Defaults to 8001
+                </ul>
             </td>
         </tr>
         <tr>
@@ -81,11 +108,17 @@ The following fields are defined within the **lamps.conf** configuration file an
             </td>
         </tr>
         <tr>
+            <td>
+               apache-svn
+            </td>
             <td>
                 LAMPS_SVN_HTTP
             </td>
             <td>
-              Stops all running LAMPS containers.
+                apache-svn HTTPS port number
+                <ul>
+                    <li>Defaults to 90
+                </ul>
             </td>
         </tr>
         <tr>
@@ -94,6 +127,9 @@ The following fields are defined within the **lamps.conf** configuration file an
             </td>
         </tr>
         <tr>
+            <td>
+               mariadb
+            </td>
             <td>
                 LAMPS_MARIADB
             </td>
@@ -103,6 +139,9 @@ The following fields are defined within the **lamps.conf** configuration file an
         </tr>
         <tr>
             <td>
+               mariadb
+            </td>
+            <td>
                 LAMPS_DB
             </td>
             <td>
@@ -111,6 +150,9 @@ The following fields are defined within the **lamps.conf** configuration file an
         </tr>
         <tr>
             <td>
+               mariadb
+            </td>
+            <td>
                 LAMPS_ROOT
             </td>
             <td>
@@ -118,6 +160,9 @@ The following fields are defined within the **lamps.conf** configuration file an
             </td>
         </tr>
         <tr>
+            <td>
+               mariadb
+            </td>
             <td>
                 LAMPS_ROOT_PASS
             </td>
@@ -131,6 +176,9 @@ The following fields are defined within the **lamps.conf** configuration file an
             </td>
         </tr>
         <tr>
+            <td>
+               phpmyadmin
+            </td>
             <td>
                 LAMPS_PHPMYADMIN
             </td>
