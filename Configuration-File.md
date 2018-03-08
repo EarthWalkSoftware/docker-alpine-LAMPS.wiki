@@ -1,8 +1,5 @@
 ### The LAMPS Configuration File  
 
-    LAMPS_USER_NAME=root
-    LAMPS_USER_PASS=""
-
     LAMPS_APACHE_HTTP=80
     LAMPS_APACHE_HTTPS=443
 
