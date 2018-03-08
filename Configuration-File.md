@@ -204,3 +204,7 @@ The following fields are defined within the **lamps.conf** configuration file an
     </tbody>
 </table>  
 
+____  
+
+Proceed to [Configuring the Run Script](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Configuring-the-Run-Script), or return to [Installing the LAMPS Scripts](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Installing-the-LAMPS-Scripts).  
+
