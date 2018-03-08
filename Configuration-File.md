@@ -70,7 +70,7 @@ The following fields are defined within the **lamps.conf** configuration file an
                 LAMPS_APACHE_HTTP
             </td>
             <td>
-              apache HTTP port number
+              HTTP port number
               <ul>
                 <li>Defaults to 80
               </ul>
@@ -84,7 +84,7 @@ The following fields are defined within the **lamps.conf** configuration file an
                 LAMPS_APACHE_HTTPS
             </td>
             <td>
-                apache HTTPS port number
+                HTTPS port number
                 <ul>
                     <li>Defaults to 443
                 </ul>
@@ -103,7 +103,7 @@ The following fields are defined within the **lamps.conf** configuration file an
                 LAMPS_APACHE_5_HTTP
             </td>
             <td>
-                apache-php5 HTTP port number
+                HTTP port number
                 <ul>
                     <li>Defaults to 8000
                 </ul>
@@ -117,7 +117,7 @@ The following fields are defined within the **lamps.conf** configuration file an
                 LAMPS_APACHE_5_HTTPS
             </td>
             <td>
-                apache-php5 HTTPS port number
+                HTTPS port number
                 <ul>
                     <li>Defaults to 8001
                 </ul>
@@ -136,7 +136,7 @@ The following fields are defined within the **lamps.conf** configuration file an
                 LAMPS_SVN_HTTP
             </td>
             <td>
-                apache-svn HTTPS port number
+                HTTP port number
                 <ul>
                     <li>Defaults to 90
                 </ul>
@@ -155,7 +155,7 @@ The following fields are defined within the **lamps.conf** configuration file an
                 LAMPS_MARIADB
             </td>
             <td>
-                mariadb HTTP port number.
+                HTTP port number.
                 <ul>
                     <li>Defaults to 3306
                 </ul>
@@ -169,7 +169,7 @@ The following fields are defined within the **lamps.conf** configuration file an
                 LAMPS_DB
             </td>
             <td>
-                mariadb default database name.
+                default database name.
                 <ul>
                     <li>Defaults to "db"
                 </ul>
@@ -183,7 +183,7 @@ The following fields are defined within the **lamps.conf** configuration file an
                 LAMPS_ROOT
             </td>
             <td>
-                mariadb Root access allowed.
+                root access allowed.
                 <ul>
                     <li>Defaults to "yes"
                 </ul>
@@ -197,7 +197,7 @@ The following fields are defined within the **lamps.conf** configuration file an
                 LAMPS_ROOT_PASS
             </td>
             <td>
-                mariadb root password.
+                root password.
                 <ul>
                     <li>Defaults to empty.
                 </ul>
@@ -216,7 +216,7 @@ The following fields are defined within the **lamps.conf** configuration file an
                 LAMPS_PHPMYADMIN
             </td>
             <td>
-                phpmyadmin HTTP port number.
+                HTTP port number.
                 <ul>
                     <li>Defaults to 9000
                 </ul>
