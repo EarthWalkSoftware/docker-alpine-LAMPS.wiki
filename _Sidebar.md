@@ -8,7 +8,11 @@ Setup LAMPS
   + [Manual Configuration](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Configuring-the-Run-Script)
   + [Configuration File]()
   + [Adding Fields]()
+***  
+Running LAMPS  
 - [Installing Images](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Installing-the-LAMPS-Scripts)
-  + [](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Installing,-Running-and-Controlling-LAMPS)
-***
+  + [Initialize Databases](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Installing,-Running-and-Controlling-LAMPS)  
+- [] ()  
+
+***  
 [License](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/License)
