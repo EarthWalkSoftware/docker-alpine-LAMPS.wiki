@@ -6,20 +6,22 @@ The purpose of the **earthwalksoftware/alpine-LAMPS** project is to provide a qu
 
 The alpine-LAMPS repository contains shell scripts designed to install, setup and maintain a "latest" version of a LAMPS (Linux-Apache-MariaDB-Php-Subversion) server.  The following [docker](https://www.docker.com/)-based [Alpine Linux](https://alpinelinux.org/) images will be installed on a Linux host:
 
+<ul>
 <dl>
   <dt>Apache 2.2 Web Server</dt>
     <dd>from <a href="https://hub.docker.com/r/nimmis/alpine-apache/">nimmis/alpine-apache</a></dd>
   <dt>MariaDB Database Server (a MySql spin)</dt>
     <dd>from <a href="https://hub.docker.com/r/nimmis/alpine-mariadb/">nimmis/alpine-mariadb</a></dd>
   <dt>PHP 7 or PHP 5 or both</dt>
-    <dd><ul><li>from <a href="https://hub.docker.com/r/nimmis/alpine-apache-php7/">nimmis/alpine-apache-php7</a></li>
-            <li>from <a href="https://hub.docker.com/r/nimmis/alpine-apache-php5/">nimmis/alpine-apache-php5</a></li>
-        </ul></dd>
+    <dd>from <a href="https://hub.docker.com/r/nimmis/alpine-apache-php7/">nimmis/alpine-apache-php7</a><br>  
+        from <a href="https://hub.docker.com/r/nimmis/alpine-apache-php5/">nimmis/alpine-apache-php5</a>
+    </dd>
   <dt>Subversion Server (Apache2.2 + WebDAV + DAV-SVN)</dt>
     <dd>from <a href="https://hub.docker.com/r/earthwalksoftware/alpine-svn/">earthwalksoftware/alpine-svn</a></dd>
   <dt>phpMyAdmin</dt>
     <dd>from <a href="https://hub.docker.com/r/phpmyadmin/phpmyadmin/">phpmyadmin/phpmyadmin</a></dd>
 </dl>
+</ul>
 
 Scripts are provided to uninstall, tag, and remove docker images and scripts to run, start, restart and stop docker containers created from the docker images (refer to the section titled [alpine-LAMPS](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/alpine-LAMPS) for more details).
 
