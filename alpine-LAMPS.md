@@ -14,6 +14,13 @@
   </thead>
   <tbody>
     <tr>
+      <td>lamps-run</td>
+      <td>Run (create and start) all *LAMPS* containers in the proper sequence <br> and with the proper options and environment variables.</td>
+    </tr>
+    <tr>
+      <td colspan=2>&nbsp;</td>
+    </tr>
+    <tr>
       <td>lamps-start</td>
       <td>Start all *LAMPS* containers</td>
     </tr>
@@ -24,10 +31,6 @@
     <tr>
       <td>lamps-restart</td>
       <td>Restart all *LAMPS* containers</td>
-    </tr>
-    <tr>
-      <td>lamps-run</td>
-      <td>Run (create and start) all *LAMPS* containers in the proper sequence <br> and with the proper options and environment variables.</td>
     </tr>
   </tbody>
 </table>  
