@@ -32,8 +32,6 @@
   </tbody>
 </table>  
 
-___  
-
 <table>
   <thead>
     <tr>
