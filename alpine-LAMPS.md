@@ -56,6 +56,13 @@ The following _utility_ scripts may be used to manage the **LAMPS** images and c
       <td>Download, create localized images, and remove the original images.</td>
     </tr>
     <tr>
+      <td><b>lamps-uninstall</b></td>
+      <td>Stop and remove all <b>LAMPS</b> containers and images.</td>
+    </tr>
+    <tr>
+      <td colspan=2>&nbsp;</td>
+    </tr>
+    <tr>
       <td><b>lamps-pull</b></td>
       <td>Pull all <b>LAMPS</b> images to the docker host.</td>
     </tr>
@@ -74,10 +81,6 @@ The following _utility_ scripts may be used to manage the **LAMPS** images and c
     <tr>
       <td><b>lamps-tag</b></td>
       <td>Localize all newly pulled <b>LAMPS</b> images.</td>
-    </tr>
-    <tr>
-      <td><b>lamps-uninstall</b></td>
-      <td>Stop and remove all <b>LAMPS</b> containers and images.</td>
     </tr>
   </tbody>
 </table>
