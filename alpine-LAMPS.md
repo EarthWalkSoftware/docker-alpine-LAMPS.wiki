@@ -86,5 +86,5 @@ The following _utility_ scripts may be used to manage the **LAMPS** images and c
 </table>
 
 ***
-Proceed to the section titled [Installing the LAMPS Scripts](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Installing-the-LAMPS-Scripts).
+Proceed to the section titled [Installing the LAMPS Images and Scripts](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Installing-the-LAMPS-Images).
 ***
