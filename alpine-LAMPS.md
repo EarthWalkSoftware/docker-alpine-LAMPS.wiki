@@ -1,20 +1,11 @@
 ### alpine-LAMPS
 **alpine-LAMPS** is used to build a docker container to install the following *LAMPS* scripts on the docker container host, and then to end and remove itself (leaving only the **alpine-LAMPS** docker image). The following scripts to control and manage *LAMPS* images and containers are installed:
 
-#### Control Scripts
-- #### lamps-start
-   Start all *LAMPS* containers
-- #### lamps-stop
-   Stop all running *LAMPS* containers.
-- #### lamps-restart
-   Restart all *LAMPS* containers
-- #### lamps-run
-   Run (create and start) all *LAMPS* containers in the proper sequence and with the proper options and environment variables.   
 
 <table>
   <thead>
     <tr>
-      <th colspan=2>Utility Scripts</th>
+      <th colspan=2>Control Scripts</th>
     </tr>
     <tr>
       <th>Script</th>
@@ -22,6 +13,22 @@
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td>lamps-start</td>
+      <td>Start all *LAMPS* containers</td>
+    </tr>
+    <tr>
+      <td>lamps-stop</td>
+      <td>Stop all running *LAMPS* containers.</td>
+    </tr>
+    <tr>
+      <td>lamps-restart</td>
+      <td>Restart all *LAMPS* containers</td>
+    </tr>
+    <tr>
+      <td>lamps-run</td>
+      <td>Run (create and start) all *LAMPS* containers in the proper sequence and with the proper options and environment variables.</td>
+    </tr>
   </tbody>
 </table>
 
