@@ -27,7 +27,7 @@
     </tr>
     <tr>
       <td>lamps-run</td>
-      <td>Run (create and start) all *LAMPS* containers in the proper sequence and <br>with the proper options and environment variables.</td>
+      <td>Run (create and start) all *LAMPS* containers in the proper sequence <br> and with the proper options and environment variables.</td>
     </tr>
   </tbody>
 </table>  
