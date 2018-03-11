@@ -17,6 +17,12 @@ Running LAMPS
 - [Start Containers]( )  
 - [Restart Containers]( )  
 - [Stop Containers]( )  
+- [Remove Containers]( )
+
+***  
+Uninstalling LAMPS  
+- [Uninstalling Images]( )
+  + [Uninstall]( )
 
 ***  
 [License](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/License)
