@@ -47,32 +47,32 @@
   </thead>
   <tbody>
     <tr>
-      <td>lamps-install</td>
+      <td><b>lamps-install</b></td>
       <td>Download, create localized images, and remove the original images.</td>
     </tr>
     <tr>
-      <td>lamps-pull</td>
-      <td>Pull all *LAMPS* images to the docker host.</td>
+      <td><b>lamps-pull</b></td>
+      <td>Pull all <b>LAMPS</b> images to the docker host.</td>
     </tr>
     <tr>
-      <td>lamps-rm</td>
-      <td>Remove all *LAMPS* containers.</td>
+      <td><b>lamps-rm</b></td>
+      <td>Remove all <b>LAMPS</b> containers.</td>
     </tr>
     <tr>
-      <td>lamps-rmi</td>
-      <td>Remove all *LAMPS* images.</td>
+      <td><b>lamps-rmi</b></td>
+      <td>Remove all <b>LAMPS</b> images.</td>
     </tr>
     <tr>
-      <td>lamps-rmpulls</td>
-      <td>Remove all originally pulled (non-localized) *LAMPS* images.</td>
+      <td><b>lamps-rmpulls</b></td>
+      <td>Remove all originally pulled (non-localized) <b>LAMPS</b> images.</td>
     </tr>
     <tr>
-      <td>lamps-tag</td>
-      <td>Localize all newly pulled *LAMPS* images.</td>
+      <td><b>lamps-tag</b></td>
+      <td>Localize all newly pulled <b>LAMPS</b> images.</td>
     </tr>
     <tr>
-      <td>lamps-uninstall</td>
-      <td>Stop and remove all *LAMPS* containers and images.</td>
+      <td><b>lamps-uninstall</b></td>
+      <td>Stop and remove all <b>LAMPS</b> containers and images.</td>
     </tr>
   </tbody>
 </table>
