@@ -1,4 +1,4 @@
-### Installing the LAMPS Scripts
+### Installing the LAMPS Images and Scripts
 ***
 #### Docker User Namespaces (a.k.a. Subordinate uid/gid)  
 
