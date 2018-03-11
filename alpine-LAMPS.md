@@ -14,23 +14,23 @@
   </thead>
   <tbody>
     <tr>
-      <td>lamps-run</td>
-      <td>Run (create and start) all *LAMPS* containers in the proper sequence <br> and with the proper options and environment variables.</td>
+      <td><b>lamps-run</b></td>
+      <td>Run (create and start) all <b>LAMPS</b> containers in the proper sequence <br> and with the proper options and environment variables.</td>
     </tr>
     <tr>
       <td colspan=2>&nbsp;</td>
     </tr>
     <tr>
-      <td>lamps-start</td>
-      <td>Start all *LAMPS* containers</td>
+      <td><b>lamps-start</b></td>
+      <td>Start all stopped <b>LAMPS</b> containers</td>
     </tr>
     <tr>
-      <td>lamps-stop</td>
-      <td>Stop all running *LAMPS* containers.</td>
+      <td><b>lamps-stop</b></td>
+      <td>Stop all running <b>LAMPS</b> containers.</td>
     </tr>
     <tr>
-      <td>lamps-restart</td>
-      <td>Restart all *LAMPS* containers</td>
+      <td><b>lamps-restart</b></td>
+      <td>Restart all <b>LAMPS</b> containers</td>
     </tr>
   </tbody>
 </table>  
