@@ -1,7 +1,5 @@
-### Installing, Running and Controlling LAMPS
-***
-### This section discusses the *LAMPS* scripts and their purpose.  
-
+### Installing the LAMPS images  
+***  
 In the following, it assumed that the *LAMPS* scripts have been installed in the **/usr/local/bin** directory on the docker _host_.
   + also-known-as **the LAMPS directory**.
 ***
