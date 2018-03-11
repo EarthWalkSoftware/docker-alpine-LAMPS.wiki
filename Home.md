@@ -30,5 +30,3 @@ All of the docker images are well documented and maintained on [Docker Hub](hub.
 The use of [Alpine Linux](https://alpinelinux.org/) and [nimmis/alpine-micro](https://hub.docker.com/r/nimmis/alpine-micro/) containers keeps the docker image overhead to less than 600 MB.
 ***
 Proceed to the next section titled [alpine-LAMPS](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/alpine-LAMPS) for an overview of **earthwalksoftware/alpine-LAMPS**.
-***  
-[License](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/License)
