@@ -16,21 +16,32 @@
       <td>lamps-install</td>
       <td>Download, create localized images, and remove the original images.</td>
     </tr>
+    <tr>
+      <td>lamps-pull</td>
+      <td>Pull all *LAMPS* images to the docker host.</td>
+    </tr>
+    <tr>
+      <td>lamps-rm</td>
+      <td>Remove all *LAMPS* containers.</td>
+    </tr>
+    <tr>
+      <td>lamps-rmi</td>
+      <td>Remove all *LAMPS* images.</td>
+    </tr>
+    <tr>
+      <td>lamps-rmpulls</td>
+      <td>Remove all originally pulled (non-localized) *LAMPS* images.</td>
+    </tr>
+    <tr>
+      <td>lamps-tag</td>
+      <td>Localize all newly pulled *LAMPS* images.</td>
+    </tr>
+    <tr>
+      <td>lamps-uninstall</td>
+      <td>Stop and remove all *LAMPS* containers and images.</td>
+    </tr>
   </tbody>
 </table>
-
-- #### lamps-pull
-   Pull all *LAMPS* images to the docker host.
-- #### lamps-rm
-   Remove all *LAMPS* containers.
-- #### lamps-rmi
-   Remove all *LAMPS* images.
-- #### lamps-rmpulls
-   Remove all originally pulled (non-localized) *LAMPS* images.
-- #### lamps-tag
-   Localize all newly pulled *LAMPS* images.
-- #### lamps-uninstall
-   Stop and remove all *LAMPS* containers and images.
 
 #### Control Scripts
 - #### lamps-start
