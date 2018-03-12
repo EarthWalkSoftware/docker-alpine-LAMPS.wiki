@@ -1,2 +1,2 @@
-### Configuring Container Scripts  
+### Configuring the container scripts  
 ____  
