@@ -1,4 +1,4 @@
-[HOME](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/EarthWalkSoftware-LAMPS)  
+[Home](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/EarthWalkSoftware/docker-alpine-LAMPS)  
 [alpine-LAMPS](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/alpine-LAMPS)  
 ***
 Setup LAMPS  
