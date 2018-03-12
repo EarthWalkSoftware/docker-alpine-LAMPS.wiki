@@ -265,5 +265,9 @@ The following fields are defined within the **lamps.conf** configuration file an
 
 ____  
 
+[Installed LAMPS Scripts&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Installed-LAMPS-Scripts)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Manually Configuring the Run Script](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Configuring-the-Run-Script)  
+
+____  
+
 Proceed to [Manual Configuration](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Configuring-the-Run-Script), or return to [Installed LAMPS Scripts](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Installed-LAMPS-Scripts).  
 
