@@ -33,25 +33,25 @@ The run script, **lamps-run**, creates and runs containers from each of the down
 ***
 2. ### Configure the *apache-php5* container (*Apache 2.2 + PHP-5*).
 
-        docker run -d --name=apache-php5 --restart unless-stopped -p 8000:80 -p 8001:443 -v /path-to-html-document:/web  apache-php5:latest  
+        docker run -d --name=apache-php5 --restart unless-stopped -p $LAMPS_APACHE_5_HTTP:80 -p LAMPS_APACHE_5_HTTPS:443 -v /path-to-html-document:/web  apache-php5:latest  
 
    #### Goto [nimmis/alpine-apache-php5](https://hub.docker.com/r/nimmis/alpine-apache-php5/) for a complete discussion of the available options and settings.  
 
    #### Minimum Option Settings
 
-   + **http Port**  
+   + **LAMPS_APACHE_5_HTTP**  
      Set the **http** port by mapping a *docker host port* to *container port 80*
 
-           -p docker-host-port:80  
+           -p $LAMPS_APACHE_5_HTTP:80  
 
-     - In the command line above, *-p 8000:80* maps the *docker host port 8000* to *container port 80*.  
+     - In the command line above, *-p $LAMPS_APACHE_5_HTTP:80* maps the *docker host port LAMPS_APACHE_5_HTTP* to *container port 80*.  
 
-   + **https Port**  
+   + **LAMPS_APACHE_5_HTTPS**  
      Set the **https** port by mapping a *docker host port* to *container port 443*
 
-           -p docker-host-port:443  
+           -p $LAMPS_APACHE_5_HTTPS:443  
 
-     - In the command line above, *-p 8001:443* maps the *docker host port 8001* to *container port 443*.  
+     - In the command line above, *-p $LAMPS_APACHE_5_HTTPS:443* maps the *docker host port LAMPS_APACHE_5_HTTPS* to *container port 443*.  
 
    + **Volume**  
      Set the **Apache Document Volume** by mapping a docker host volume to *container volume /web*
@@ -62,7 +62,7 @@ The run script, **lamps-run**, creates and runs containers from each of the down
 ***
 3. ### Configure the *mariadb* (*MariaDB*) container.
 
-       docker run -d --name=mariadb --restart unless-stopped -p 3306:3306 -e MARIADB_DATABASE=database-name -e MARIADB_ROOT_PASSWORD=password -e MARIADB_REMOTE_ROOT=yes -e MARIADB_USER=user-name -e MARIADB_PASSWORD=user-password -v /home/user-name/mariadb:/data mariadb:latest  
+       docker run -d --name=mariadb --restart unless-stopped -p $LAMPS_MARIADB:3306 -e MARIADB_DATABASE=$LAMPS_DB -e MARIADB_ROOT_PASSWORD=$LAMPS_ROOT_PASS -e MARIADB_REMOTE_ROOT=$LAMPS_ROOT -v /home/user-name/mariadb:/data mariadb:latest  
 
    #### Goto [nimmis/alpine-mariadb](https://hub.docker.com/r/nimmis/alpine-mariadb/) for a complete discussion of the available options and settings.  
 
@@ -98,19 +98,24 @@ The run script, **lamps-run**, creates and runs containers from each of the down
 
      - In the command line above, *-e MARIADB_REMOTE_ROOT=yes* assigns the string *yes* to *container environment variable MARIADB_REMOTE_ROOT*.  The default value is *no*.
 
-   + **MARIADB_USER**  
-     Set the **user-name** by assigning the user's *login name*
+   #### Advanced Option Settings
+   The following 2 options are used to create a new user to access the designated database:
+
+       -e MARIADB_DATABASE=$LAMPS_USER_NAME -e MARIADB_ROOT_PASSWORD=$LAMPS_USER_PASS  
+
+    + **MARIADB_USER**  
+     Set the **LAMPS_USER_NAME** by assigning the user's *login name*
 
            -e MARIADB_USER=user-name  
 
-     - In the command line above, *-e MARIADB_USER=user-name* assigns the string *user-name* to *container environment variable MARIADB_USER*.
+     - In the command line above, *-e MARIADB_USER=$LAMPS_USER_NAME* assigns the string *$LAMPS_USER_NAME* to *container environment variable MARIADB_USER*.
 
    + **MARIADB_PASSWORD**  
-     Set the **user-password** by assigning the user's *password*
+     Set the **LAMPS_USER_PASS** by assigning the user's *password*
 
-           -e MARIADB_PASSWORD=user-password  
+           -e MARIADB_PASSWORD=$LAMPS_USER_PASS  
 
-     - In the command line above, *-e MARIADB_PASSWORD=user-password* assigns the string *user-password* to *container environment variable MARIADB_PASSWORD*.
+     - In the command line above, *-e MARIADB_PASSWORD=$LAMPS_USER_PASS* assigns the string *$LAMPS_USER_PASS* to *container environment variable MARIADB_PASSWORD*.
 
 ***
 4. ### Configure the *apache-svn* container (*Apache 2.2 + Subversion + WebDAV*).
