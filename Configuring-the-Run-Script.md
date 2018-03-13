@@ -143,12 +143,10 @@ The run script, **lamps-run**, creates and runs containers from each of the down
        docker run -d \
                   --name=apache-svn \
                   --restart unless-stopped \
-                  -p LAMPS_SVN_HTTP:80 \
-                  -e SVN_REPO=project \
-                  -e SVN_USER=user \
-                  -e SVN_PASS=password \
-                  -e SVN_HTML=svn.html \
-                  -v /subversion-folder:/svn  
+                  -p $LAMPS_SVN_HTTP:80 \
+                  -e SVN_REPO=$LAMPS_SVN_REPO \
+                  -e SVN_HTML=$LAMPS_SVN_HTML \
+                  -v $LAMPS_SVN:/svn  
               apache-svn:latest  
 
    #### Goto [earthwalksoftware/alpine-svn](https://hub.docker.com/r/earthwalksoftware/alpine-svn/) for a complete discussion of the available options and settings.  
@@ -177,24 +175,25 @@ The run script, **lamps-run**, creates and runs containers from each of the down
    + **SVN_REPO**  
      Set the **svn-repository-name** by assigning the name of the repository to use/create
 
-           -e SVN_REPO=repository-name  
+           -e SVN_REPO=$LAMPS_SVN_REPO    
 
-     - In the command line above, *-e SVN_REPO=project* assigns the name *project* to *container environment variable SVN_REPO*.
+     - In the command line above, *-e SVN_REPO=$LAMPS_SVN_REPO* assigns the name *$LAMPS_SVN_REPO* to *container environment variable SVN_REPO*.
      - If **SVN_REPO** is set, no repository will be created or selected automatically.
      - This setting is *OPTIONAL*.
 
    + **SVN_HTML**  
      Set the path to a **svn-html-folder** by assigning the name of the html folder
 
-           -e SVN_HTML=svn-html-folder  
+           -e SVN_HTML=$LAMPS_SVN_HTML  
 
-     - In the command line above, *-e SVN_HTML=svn-html-folder* assigns the *folder name* to *container environment variable SVN_HTML*.  
+     - In the command line above, *-e SVN_HTML=$LAMPS_SVN_HTML* assigns the *$LAMPS_SVN_HTML* to *container environment variable SVN_HTML*.  
      - This setting is *OPTIONAL*.
 
-   #### Advanced Option Settings
+   #### Advanced Option Settings  
+
    The following 2 options are used to create a new user to access the designated database:
 
-       -e MARIADB_DATABASE=$LAMPS_USER_NAME -e MARIADB_ROOT_PASSWORD=$LAMPS_USER_PASS  
+       -e SVN_USER=$LAMPS_SVN_USER -e SVN_PASS=$LAMPS_SVN_PASS  
 
    + **SVN_USER**  
      Create/Modify a **svn-user** by assigning the name of the user
