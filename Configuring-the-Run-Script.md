@@ -1,28 +1,28 @@
-### Manual Configuration
+### Manually configuring the Run script
 ***
 The run script, **lamps-run**, creates and runs containers from each of the downloaded images.  The containers that are created must be configured in the **lamps-run** script to set the run-time options.
 ***
 1. ### Configure the *apache* container (*Apache 2.2 + PHP-7*).
 
-        docker run -d --name=apache --restart unless-stopped -p 80:80 -p 443:443 -v /path-to-html-document:/web  apache-php7:latest  
+        docker run -d --name=apache --restart unless-stopped -p $LAMPS_APACHE_HTTP:80 -p $LAMPS_APACHE_HTTPS:443 -v /path-to-html-document:/web  apache-php7:latest  
 
    #### Goto [nimmis/alpine-apache-php7](https://hub.docker.com/r/nimmis/alpine-apache-php7/) for a complete discussion of the available options and settings.  
 
    #### Minimum Option Settings
 
-   + **http Port**  
-     Set the **http** port by mapping a *docker host port* to *container port 80*
+   + **LAMPS_APACHE_HTTP**  
+     Set the **http** port by mapping a *LAMPS_APACHE_HTTP* to *container port 80*
 
-           -p docker-host-port:80  
+           -p $LAMPS_APACHE_HTTP:80  
 
-     - In the command line above, *-p 80:80* maps the *docker host port 80* to *container port 80*.  
+     - In the command line above, *-p $LAMPS_APACHE_HTTP:80* maps the *docker host port LAMPS_APACHE_HTTP* to *container port 80*.  
 
-   + **https Port**  
-     Set the **https** port by mapping a *docker host port* to *container port 443*
+   + **LAMPS_APACHE_HTTPS**  
+     Set the **https** port by mapping a *LAMPS_APACHE_HTTPS* to *container port 443*
 
-           -p docker-host-port:443  
+           -p $LAMPS_APACHE_HTTPS:443  
 
-     - In the command line above, *-p 443:443* maps the *docker host port 443* to *container port 443*.  
+     - In the command line above, *-p $LAMPS_APACHE_HTTPS:443* maps the *docker host port LAMPS_APACHE_HTTPS* to *container port 443*.  
 
    + **Volume**  
      Set the **Apache Document Volume** by mapping a docker host volume to the *container volume /web*
