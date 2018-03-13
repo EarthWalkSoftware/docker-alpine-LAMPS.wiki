@@ -9,7 +9,7 @@ The run script, **lamps-run**, creates and runs containers from each of the down
                   --restart unless-stopped \
                   -p $LAMPS_APACHE_HTTP:80 \
                   -p $LAMPS_APACHE_HTTPS:443 \
-                  -v /path-to-html-document:/web  
+                  -v $LAMPS_APACHE_WEB:/web  
               apache-php7:latest  
 
    #### Goto [nimmis/alpine-apache-php7](https://hub.docker.com/r/nimmis/alpine-apache-php7/) for a complete discussion of the available options and settings.  
@@ -33,9 +33,9 @@ The run script, **lamps-run**, creates and runs containers from each of the down
    + **Volume**  
      Set the **Apache Document Volume** by mapping a docker host volume to the *container volume /web*
 
-           -v /docker-host-volume:/web  
+           -v /$LAMPS_APACHE_WEB:/web  
 
-     - In the command line above, *-v /path-to-html-document* maps the *docker-host-volume /path-to-html-document* to *container volume /web*.
+     - In the command line above, *-v $LAMPS_APACHE_WEB* maps the *docker-host-volume $LAMPS_APACHE_WEB* to *container volume /web*.
 ***
 2. ### Configure the *apache-php5* container (*Apache 2.2 + PHP-5*).
 
@@ -43,8 +43,8 @@ The run script, **lamps-run**, creates and runs containers from each of the down
                   --name=apache-php5 \
                   --restart unless-stopped \
                   -p $LAMPS_APACHE_5_HTTP:80 \
-                  -p LAMPS_APACHE_5_HTTPS:443 \
-                  -v /path-to-html-document:/web  \
+                  -p $LAMPS_APACHE_5_HTTPS:443 \
+                  -v $LAMPS_APACHE_5_WEB:/web  \
               apache-php5:latest  
 
    #### Goto [nimmis/alpine-apache-php5](https://hub.docker.com/r/nimmis/alpine-apache-php5/) for a complete discussion of the available options and settings.  
@@ -68,9 +68,9 @@ The run script, **lamps-run**, creates and runs containers from each of the down
    + **Volume**  
      Set the **Apache Document Volume** by mapping a docker host volume to *container volume /web*
 
-           -v docker-host-volume:/web  
+           -v $LAMPS_APACHE_5_WEB:/web  
 
-     - In the command line above, *-v /path-to-html-document* maps the *docker-host-volume /path-to-html-document* to *container volume /web*.
+     - In the command line above, *-v $LAMPS_APACHE_5_WEB* maps the *docker-host-volume $LAMPS_APACHE_5_WEB* to *container volume /web*.
 ***
 3. ### Configure the *mariadb* (*MariaDB*) container.
 
@@ -81,7 +81,7 @@ The run script, **lamps-run**, creates and runs containers from each of the down
                   -e MARIADB_DATABASE=$LAMPS_DB \
                   -e MARIADB_ROOT_PASSWORD=$LAMPS_ROOT_PASS \
                   -e MARIADB_REMOTE_ROOT=$LAMPS_ROOT \
-                  -v /home/user-name/mariadb:/data \
+                  -v $LAMPS_MARIADB_DATA:/data \
               mariadb:latest  
 
    #### Goto [nimmis/alpine-mariadb](https://hub.docker.com/r/nimmis/alpine-mariadb/) for a complete discussion of the available options and settings.  
@@ -89,11 +89,11 @@ The run script, **lamps-run**, creates and runs containers from each of the down
    #### Minimum Option Settings
 
    + **Volume**  
-     Set the **mariadb-folder-path** by mapping a *docker host volume* to *container volume /data*
+     Set the **mariadb-folder-path** (the path to the database) by mapping a *docker host volume* to *container volume /data*
 
-           -v docker-host-volume:/data  
+           -v $LAMPS_MARIADB_DATA:/data  
 
-     - In the command line above, *-v /home/user-name/mariadb* maps the *docker-host-volume /home/user-name/mariadb* to *container volume /data*.
+     - In the command line above, *-v $LAMPS_MARIADB_DATA* maps the *docker-host-volume $LAMPS_MARIADB_DATA* to *container volume /data*.
 
    #### Environment Settings
 
@@ -121,12 +121,12 @@ The run script, **lamps-run**, creates and runs containers from each of the down
    #### Advanced Option Settings
    The following 2 options are used to create a new user to access the designated database:
 
-       -e MARIADB_DATABASE=$LAMPS_USER_NAME -e MARIADB_ROOT_PASSWORD=$LAMPS_USER_PASS  
+       -e MARIADB_USER=$LAMPS_USER_NAME -e MARIADB_ROOT_PASSWORD=$LAMPS_USER_PASS  
 
     + **MARIADB_USER**  
      Set the **LAMPS_USER_NAME** by assigning the user's *login name*
 
-           -e MARIADB_USER=user-name  
+           -e MARIADB_USER=$LAMPS_USER_NAME  
 
      - In the command line above, *-e MARIADB_USER=$LAMPS_USER_NAME* assigns the string *$LAMPS_USER_NAME* to *container environment variable MARIADB_USER*.
 
