@@ -80,23 +80,23 @@ The run script, **lamps-run**, creates and runs containers from each of the down
    + **MARIADB_DATABASE**  
      Set the **database-name** by assigning the name of the database to use/create
 
-           -e MARIADB_DATABASE=db  
+           -e MARIADB_DATABASE=$LAMPS_DB  
 
-     - In the command line above, *-e MARIADB_DATABASE=database-name* assigns the string *database-name* to *container environment variable MARIADB_DATABASE*.  If none is set, /data inside the docker container will be used for the db.
+     - In the command line above, *-e MARIADB_DATABASE=$LAMPS_DB* assigns the string *$LAMPS_DB* to *container environment variable MARIADB_DATABASE*.  If none is set, /data inside the docker container will be used for the db.
 
    + **MARIADB_ROOT_PASSWORD**  
      Set the **root-password** by assigning the database root (administrative) password
 
-           -e MARIADB_ROOT_PASSWORD=password  
+           -e MARIADB_ROOT_PASSWORD=$LAMPS_ROOT_PASS  
 
-     - In the command line above, *-e MARIADB_ROOT_PASSWORD=password* assigns the string *password* to *container environment variable MARIADB_ROOT_PASSWORD*.
+     - In the command line above, *-e MARIADB_ROOT_PASSWORD=$LAMPS_ROOT_PASS* assigns the string *$LAMPS_ROOT_PASS* to *container environment variable MARIADB_ROOT_PASSWORD*.
 
    + **MARIADB_REMOTE_ROOT**  
      Set the **remote-root** authorization by assigning *yes* to the MARIADB_REMOTE_ROOT environment variable
 
-           -e MARIADB_REMOTE_ROOT=yes  
+           -e MARIADB_REMOTE_ROOT=$LAMPS_ROOT  
 
-     - In the command line above, *-e MARIADB_REMOTE_ROOT=yes* assigns the string *yes* to *container environment variable MARIADB_REMOTE_ROOT*.  The default value is *no*.
+     - In the command line above, *-e MARIADB_REMOTE_ROOT=$LAMPS_ROOT* assigns the string *$LAMPS_ROOT* to *container environment variable MARIADB_REMOTE_ROOT*.  The default value is *no*.
 
    #### Advanced Option Settings
    The following 2 options are used to create a new user to access the designated database:
