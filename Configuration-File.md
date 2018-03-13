@@ -1,4 +1,6 @@
-### The LAMPS Configuration File  
+### Configuring the container scripts  
+____  
+#### The LAMPS Configuration File  
 
     LAMPS_DATA=/data
 
@@ -262,6 +264,12 @@ The following fields are defined within the **lamps.conf** configuration file an
         </tr>
     </tbody>
 </table>  
+
+____  
+
+#### Configuring lamps-run and lamps-init
+
+The two container scripts that require configuration are the two startup  **lamps-init** and **lamps-run**.
 
 ____  
 
