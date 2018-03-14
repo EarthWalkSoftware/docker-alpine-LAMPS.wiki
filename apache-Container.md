@@ -43,5 +43,5 @@ Refer to [nimmis/alpine-apache-php7](https://hub.docker.com/r/nimmis/alpine-apac
 
 ____  
 
-[Configuration File&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Configuration File)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  apache-php5 Container](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/apache-php5-Container)  
+[Configuration File&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Configuration-File)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  apache-php5 Container](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/apache-php5-Container)  
 
