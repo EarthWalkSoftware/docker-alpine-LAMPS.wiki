@@ -1,4 +1,6 @@
-### Configure the *apache-php5* container (*Apache 2.2 + PHP-5*).
+### Configure the *apache-php5* container (*Apache 2.2 + PHP-5*).  
+
+The following command line is included in the lamp-run script to create and run the apache-php7 container  
 
        docker run -d \
                   --name=apache-php5 \
