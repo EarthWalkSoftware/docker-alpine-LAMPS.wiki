@@ -1,6 +1,6 @@
 ### Configure the *phpmyadmin* container (*phpMyAdmin*).  
 
-The following command line is included in the lamp-run script to create and run the mariadb container  
+The following command line is included in the _lamp-run_ script to create and run the **mariadb** container  
 
        docker run -d \
                   --name phpmyadmin \
