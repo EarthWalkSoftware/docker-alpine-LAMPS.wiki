@@ -275,8 +275,7 @@ The following fields are defined within the **lamps.conf** configuration file an
             <td>
                 Path to the html file to serve
                 <ul>
-                    <li>Defaults to empty (don't modify/create)
-                    <li>OPTIONAL
+                    <li>Defaults to /svn
                 </ul>
             </td>
         </tr>
