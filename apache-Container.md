@@ -12,8 +12,11 @@ The following command line is included in the lamp-run script to create and run 
 
 with variables provided by lamps.conf:
 
+    LAMPS_APACHE_HTTP=80
+    LAMPS_APACHE_HTTPS=443
+    LAMPS_APACHE_WEB=${HOME}/public_html
 
-   #### Goto [nimmis/alpine-apache-php7](https://hub.docker.com/r/nimmis/alpine-apache-php7/) for a complete discussion of the available options and settings.  
+Refer to [nimmis/alpine-apache-php7](https://hub.docker.com/r/nimmis/alpine-apache-php7/) for a complete discussion of the available options and settings.  
 
    #### Minimum Option Settings
 
@@ -40,5 +43,5 @@ with variables provided by lamps.conf:
 
 ***  
 
-#### Proceed to [Installing, Running and Controlling LAMPS](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Installing,-Running-and-Controlling-LAMPS) or return to [The LAMPS Configuration File](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Configuration-File).
+#### Proceed to [The LAMPS Configuration File](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Configuration-File) or return to [apache-php5 Container](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/apache--php5-Container).
 ***
