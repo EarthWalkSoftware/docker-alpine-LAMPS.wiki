@@ -186,8 +186,5 @@
 
 ____  
 
-[apache Container&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/apache-Container)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  apache-svn Container](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/apache-svn-Container)  
+[apache-svn Container&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/apache-svn-Container)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  mariadb Container](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/mariadb-Container)  
 
-***
-#### Proceed to [Installing, Running and Controlling LAMPS](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Installing,-Running-and-Controlling-LAMPS) or return to [The LAMPS Configuration File](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Configuration-File).
-***
