@@ -41,7 +41,8 @@ Refer to [nimmis/alpine-apache-php7](https://hub.docker.com/r/nimmis/alpine-apac
 
      - In the command line above, *-v $LAMPS_APACHE_WEB* maps the *docker-host-volume $LAMPS_APACHE_WEB* to *container volume /web*.  
 
-***  
 
-#### Proceed to [The LAMPS Configuration File](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Configuration-File) or return to [apache-php5 Container](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/apache-php5-Container).
-***
+____  
+
+[Configuration File&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Configuration File)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  apache-php5 Container](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/apache-php5-Container)  
+
