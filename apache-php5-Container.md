@@ -10,6 +10,10 @@ The following command line is included in the lamp-run script to create and run 
                   -v $LAMPS_APACHE_5_WEB:/web  \
               apache-php5:latest  
 
+with variables provided by lamps.conf:
+
+
+
    #### Goto [nimmis/alpine-apache-php5](https://hub.docker.com/r/nimmis/alpine-apache-php5/) for a complete discussion of the available options and settings.  
 
    #### Minimum Option Settings
