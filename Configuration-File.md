@@ -4,9 +4,6 @@ ____
 
     LAMPS_DATA=/data
 
-    LAMPS_USER_NAME=root
-    LAMPS_USER_PASS=""
-
     LAMPS_APACHE_HTTP=80
     LAMPS_APACHE_HTTPS=443
     LAMPS_APACHE_WEB=${HOME}/public_html
