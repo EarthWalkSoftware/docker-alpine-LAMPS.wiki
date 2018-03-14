@@ -1,5 +1,7 @@
 ### Configure the *apache-svn* container (*Apache 2.2 + Subversion + WebDAV*).
 
+The following command line is included in the lamp-run script to create and run the apache-php5 container
+
        docker run -d \
                   --name=apache-svn \
                   --restart unless-stopped \
@@ -9,7 +11,14 @@
                   -v $LAMPS_SVN:/svn  
               apache-svn:latest  
 
-   #### Goto [earthwalksoftware/alpine-svn](https://hub.docker.com/r/earthwalksoftware/alpine-svn/) for a complete discussion of the available options and settings.  
+
+    LAMPS_SVN_HTTP=90 
+    LAMPS_SVN_REPO=""
+    LAMPS_SVN_USER=""
+    LAMPS_SVN_PASS=""
+    LAMPS_SVN_HTML=/svn  
+
+Refer [earthwalksoftware/alpine-svn](https://hub.docker.com/r/earthwalksoftware/alpine-svn/) for a complete discussion of the available options and settings.  
 
    #### Minimum Option Settings
 
