@@ -11,10 +11,14 @@ to set the _LUID_ and _LGID_ environment variables to the proper _user id_ and _
 ____  
 The **alpine-lamps** container can be downloaded and installed using a command of the form:
 
-    docker run -v path-to-server-data:/data -v path-to-config:/config -v path-to-bin:/userbin --rm --name=user-container-name earthwalksoftware/alpine-lamps  
+    docker run --rm \
+               -v path-to-server-data:/data \ 
+               -v path-to-config:/config \
+               -v path-to-bin:/userbin \
+               --name=user-container-name \
+           earthwalksoftware/alpine-lamps  
 
 The variables used above are defined in the following table:  
-
 
 <table>
   <thead>
