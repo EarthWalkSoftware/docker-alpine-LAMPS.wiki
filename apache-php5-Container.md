@@ -1,6 +1,6 @@
 ### Configure the *apache-php5* container (*Apache 2.2 + PHP-5*).  
 
-The following command line is included in the lamp-run script to create and run the apache-php7 container  
+The following command line is included in the _lamp-run_ script to create and run the **apache-php5** container  
 
        docker run -d \
                   --name=apache-php5 \
@@ -12,9 +12,12 @@ The following command line is included in the lamp-run script to create and run 
 
 with variables provided by lamps.conf:
 
+    LAMPS_APACHE_5_HTTP=8080
+    LAMPS_APACHE_5_HTTPS=8081
+    LAMPS_APACHE_5_WEB=${HOME}/public_html_5
 
 
-   #### Goto [nimmis/alpine-apache-php5](https://hub.docker.com/r/nimmis/alpine-apache-php5/) for a complete discussion of the available options and settings.  
+Refer to [nimmis/alpine-apache-php5](https://hub.docker.com/r/nimmis/alpine-apache-php5/) for a complete discussion of the available options and settings.  
 
    #### Minimum Option Settings
 
