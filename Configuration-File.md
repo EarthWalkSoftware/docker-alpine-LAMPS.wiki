@@ -280,22 +280,5 @@ The following fields are defined within the **lamps.conf** configuration file an
 
 ____  
 
-#### Configuring lamps-run and lamps-init
-
-The two container scripts that require configuration are **lamps-init** and **lamps-run**, the two scripts which create **LAMPS** containers.  A snippet of code from the lamps-run (and lamps-init) script shows how the above variables are integrated into the script:
-
-
-    docker run -d \
-           --name=apache \
-           --restart unless-stopped \
-           -p $LAMPS_APACHE_HTTP:80 \
-           -p $LAMPS_APACHE_HTTPS:443\
-           -v $LAMPS_DATA/apache:/web \
-       apache-php7:latest
-
-The meaning of each of these fields for each of the **LAMPS** elements is described in the next section, titled [Manually Configuring the Run Script](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Configuring-the-Run-Script).
-
-____  
-
 [Installed LAMPS Scripts&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Installed-LAMPS-Scripts)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  apache Container](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/apache-Container)  
 
