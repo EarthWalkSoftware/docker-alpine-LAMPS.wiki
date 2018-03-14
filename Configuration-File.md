@@ -9,11 +9,17 @@ ____
 
     LAMPS_APACHE_HTTP=80
     LAMPS_APACHE_HTTPS=443
+    LAMPS_APACHE_WEB=${HOME}/public_html
 
     LAMPS_APACHE_5_HTTP=8080
     LAMPS_APACHE_5_HTTPS=8081
+    LAMPS_APACHE_5_WEB=${HOME}/public_html_5
 
     LAMPS_SVN_HTTP=90 
+    LAMPS_SVN_REPO=""
+    LAMPS_SVN_USER=""
+    LAMPS_SVN_PASS=""
+    LAMPS_SVN_HTML=/svn
 
     LAMPS_MARIADB=3306 
     LAMPS_DB=db
@@ -48,6 +54,13 @@ The following fields are defined within the **lamps.conf** configuration file an
         </tr>
     </thead>
     <tbody>
+        <tr>
+            <td COLSPAN=3>
+                <b><center>
+                  all containers
+                </center></b>
+            </td>
+        </tr>
         <tr>
             <td>
                all containers
