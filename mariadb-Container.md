@@ -186,5 +186,5 @@
 
 ____  
 
-[apache-svn Container&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/apache-svn-Container)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  mariadb Container](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/mariadb-Container)  
+[apache-svn Container&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/apache-svn-Container)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  phpmyadmin Container](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/phpmyadmin-Container)  
 
