@@ -222,9 +222,9 @@ The run script, **lamps-run**, creates and runs containers from each of the down
 
        docker run -d \
                   --name phpmyadmin \
-                  -p 9000:80 \
+                  -p $LAMPS_PHPMYADMIN:80 \
                   --link mariadb:db \
-                  -e MYSQL_ROOT_PASSWORD=root-password \
+                  -e MYSQL_ROOT_PASSWORD=$LAMPS_ROOT_PASS \
               phpmyadmin:latest  
 
    #### Goto [phpmyadmin/phpmyadmin](https://github.com/phpmyadmin/docker) for a complete discussion of the available options and settings.  
@@ -234,9 +234,9 @@ The run script, **lamps-run**, creates and runs containers from each of the down
    + **http Port**  
      Set the **http** port by mapping a *docker host port* to *container port 80*
 
-           -p docker-host-port:80  
+           -p $LAMPS_PHPMYADMIN:80  
 
-     - In the command line above, *-p 9000:80* maps the *docker host port 80* to *container port 80*.
+     - In the command line above, *-p $LAMPS_PHPMYADMIN:80* maps the *docker host port $LAMPS_PHPMYADMIN* to *container port 80*.
      - This setting is *REQUIRED* in order to communicate from an external host.
 
    + **Link**  
@@ -253,9 +253,9 @@ The run script, **lamps-run**, creates and runs containers from each of the down
    + **MYSQL_ROOT_PASSWORD**  
      Set the **root-password** by assigning the database root (administrative) password
 
-           -e MYSQL_ROOT_PASSWORD=password  
+           -e MYSQL_ROOT_PASSWORD=$LAMPS_ROOT_PASS  
 
-     - In the command line above, *-e MYSQL_ROOT_PASSWORD=password* assigns the string *password* to *container environment variable MYSQL_ROOT_PASSWORD*.
+     - In the command line above, *-e MYSQL_ROOT_PASSWORD=$LAMPS_ROOT_PASS* assigns the string *$LAMPS_ROOT_PASS* to *container environment variable MYSQL_ROOT_PASSWORD*.
      - This password should be the same as **MARIADB_ROOT_PASSWORD**.
 
 ***
