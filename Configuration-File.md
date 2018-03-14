@@ -144,6 +144,20 @@ The following fields are defined within the **lamps.conf** configuration file an
             </td>
         </tr>
         <tr>
+            <td>
+                apache
+            </td>
+            <td>
+                LAMPS_APACHE_WEB
+            </td>
+            <td>
+                Path to the apache web page 
+                <ul>
+                    <li>Defaults to ${HOME}/public_html
+                </ul>
+            </td>
+        </tr>
+        <tr>
             <td COLSPAN=3>
                 &nbsp;
             </td>
@@ -173,6 +187,20 @@ The following fields are defined within the **lamps.conf** configuration file an
                 HTTPS port number
                 <ul>
                     <li>Defaults to 8001
+                </ul>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                apache
+            </td>
+            <td>
+                LAMPS_APACHE_5_WEB
+            </td>
+            <td>
+                Path to the apache web page 
+                <ul>
+                    <li>Defaults to ${HOME}/public_html_5
                 </ul>
             </td>
         </tr>
