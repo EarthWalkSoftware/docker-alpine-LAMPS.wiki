@@ -1,6 +1,6 @@
 ### Configure the *apache-svn* container (*Apache 2.2 + Subversion + WebDAV*).
 
-The following command line is included in the lamp-run script to create and run the apache-php5 container
+The following command line is included in the _lamp-run_ script to create and run the **apache-svn** container
 
        docker run -d \
                   --name=apache-svn \
@@ -11,6 +11,7 @@ The following command line is included in the lamp-run script to create and run 
                   -v $LAMPS_SVN:/svn  
               apache-svn:latest  
 
+with variables provided by lamps.conf:
 
     LAMPS_SVN_HTTP=90 
     LAMPS_SVN_REPO=""
@@ -85,47 +86,6 @@ Refer [earthwalksoftware/alpine-svn](https://hub.docker.com/r/earthwalksoftware/
        + a new user password *$LAMPS_SVN_PASS* for the selected user is added to the authorization directory;
        + the **SVN_USER** environment variable must be set, or this setting is ignored.
      - This setting is *OPTIONAL*.
-
-***
-5. ### Configure the *phpmyadmin* container (*phpMyAdmin*).
-
-       docker run -d \
-                  --name phpmyadmin \
-                  -p $LAMPS_PHPMYADMIN:80 \
-                  --link mariadb:db \
-                  -e MYSQL_ROOT_PASSWORD=$LAMPS_ROOT_PASS \
-              phpmyadmin:latest  
-
-   #### Goto [phpmyadmin/phpmyadmin](https://github.com/phpmyadmin/docker) for a complete discussion of the available options and settings.  
-
-   #### Minimum Option Settings
-
-   + **http Port**  
-     Set the **http** port by mapping a *docker host port* to *container port 80*
-
-           -p $LAMPS_PHPMYADMIN:80  
-
-     - In the command line above, *-p $LAMPS_PHPMYADMIN:80* maps the *docker host port $LAMPS_PHPMYADMIN* to *container port 80*.
-     - This setting is *REQUIRED* in order to communicate from an external host.
-
-   + **Link**  
-     Set the **phpmyadmin-link** to the name of the Docker container to link to (mariadb)
-
-           --link mariadb:db  
-
-     - In the command line above, *--link mariadb:db* links the *phpmyadmin-db db* to *container mariadb*.
-     - This setting is *REQUIRED*.
-     - Options other than **link** are possible, check the source documentation.
-
-   #### Environment Settings
-
-   + **MYSQL_ROOT_PASSWORD**  
-     Set the **root-password** by assigning the database root (administrative) password
-
-           -e MYSQL_ROOT_PASSWORD=$LAMPS_ROOT_PASS  
-
-     - In the command line above, *-e MYSQL_ROOT_PASSWORD=$LAMPS_ROOT_PASS* assigns the string *$LAMPS_ROOT_PASS* to *container environment variable MYSQL_ROOT_PASSWORD*.
-     - This password should be the same as **MARIADB_ROOT_PASSWORD**.
 
 ***
 #### Proceed to [Installing, Running and Controlling LAMPS](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Installing,-Running-and-Controlling-LAMPS) or return to [The LAMPS Configuration File](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Configuration-File).
