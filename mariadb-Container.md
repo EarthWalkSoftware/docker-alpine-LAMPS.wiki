@@ -12,6 +12,13 @@ The following command line is included in the lamp-run script to create and run 
                   -v $LAMPS_MARIADB_DATA:/data \
               mariadb:latest  
 
+with variables provided by lamps.conf:
+
+    LAMPS_MARIADB=3306 
+    LAMPS_DB=db
+    LAMPS_ROOT=yes
+    LAMPS_ROOT_PASS=""  
+
 Refer to [nimmis/alpine-mariadb](https://hub.docker.com/r/nimmis/alpine-mariadb/) for a complete discussion of the available options and settings.  
 
    #### Minimum Option Settings
