@@ -192,7 +192,7 @@ The following fields are defined within the **lamps.conf** configuration file an
         </tr>
         <tr>
             <td>
-                apache
+                apache-php5
             </td>
             <td>
                 LAMPS_APACHE_5_WEB
@@ -220,6 +220,63 @@ The following fields are defined within the **lamps.conf** configuration file an
                 HTTP port number
                 <ul>
                     <li>Defaults to 90
+                </ul>
+            </td>
+        </tr>
+        <tr>
+            <td>
+               apache-svn
+            </td>
+            <td>
+                LAMPS_SVN_REPO
+            </td>
+            <td>
+                Subversion repository name
+                <ul>
+                    <li>Defaults to empty
+                </ul>
+            </td>
+        </tr>
+        <tr>
+            <td>
+               apache-svn
+            </td>
+            <td>
+                LAMPS_SVN_USER
+            </td>
+            <td>
+                Subversion repository user to create
+                <ul>
+                    <li>Defaults to empty (don't create a user)
+                </ul>
+            </td>
+        </tr>
+        <tr>
+            <td>
+               apache-svn
+            </td>
+            <td>
+                LAMPS_SVN_PASS
+            </td>
+            <td>
+                Subversion repository user's password to modify/create
+                <ul>
+                    <li>Defaults to empty (don't modify/create)
+                </ul>
+            </td>
+        </tr>
+        <tr>
+            <td>
+               apache-svn
+            </td>
+            <td>
+                LAMPS_SVN_HTML
+            </td>
+            <td>
+                Path to the html file to serve
+                <ul>
+                    <li>Defaults to empty (don't modify/create)
+                    <li>OPTIONAL
                 </ul>
             </td>
         </tr>
