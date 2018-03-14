@@ -1,6 +1,6 @@
 ____  
 
-[mariadb Container&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/mariadb-Container)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  apache-svn Container](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/apache-svn-Container)  
+[mariadb Container&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/mariadb-Container)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Adding New Fields](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/adding-fields)  
 
 ____  
 
@@ -49,11 +49,8 @@ Refer to [phpmyadmin/phpmyadmin](https://github.com/phpmyadmin/docker) for a com
            -e MYSQL_ROOT_PASSWORD=$LAMPS_ROOT_PASS  
 
      - In the command line above, *-e MYSQL_ROOT_PASSWORD=$LAMPS_ROOT_PASS* assigns the string *$LAMPS_ROOT_PASS* to *container environment variable MYSQL_ROOT_PASSWORD*.
-     - This password should be the same as **MARIADB_ROOT_PASSWORD**.
-
+     - This password should be the same as **MARIADB_ROOT_PASSWORD**.  
 ____  
 
-[apache Container&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/apache-Container)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  apache-svn Container](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/apache-svn-Container)  
-
-
+[apache Container&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/apache-Container)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Adding New Fields](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/adding-fields)  
 ____  
