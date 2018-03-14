@@ -37,14 +37,11 @@ The following fields are defined within the **lamps.conf** configuration file an
 <table>
     <thead>
         <tr>
-            <th colspan=3>
+            <th colspan=2>
                 LAMPS Scripts Configuration File
             </th>
         </tr>
         <tr>
-            <th>
-                Container Name
-            </th>
             <th>
                 Field Name
             </th>
@@ -55,16 +52,9 @@ The following fields are defined within the **lamps.conf** configuration file an
     </thead>
     <tbody>
         <tr>
-            <td COLSPAN=3>
-                <b><center>
-                  all containers
-                </center></b>
-            </td>
+            <th colspan=2><br>all containers</th>
         </tr>
         <tr>
-            <td>
-               all containers
-            </td>
             <td>
                 LAMPS_DATA
             </td>
@@ -76,49 +66,11 @@ The following fields are defined within the **lamps.conf** configuration file an
             </td>
         </tr>
         <tr>
-            <td COLSPAN=3>
-                &nbsp;
-            </td>
+            <th COLSPAN=2>
+                <br>apache
+            </th>
         </tr>
         <tr>
-            <td>
-               apache-svn,  
-               mariadb
-            </td>
-            <td>
-                LAMPS_USER_NAME
-            </td>
-            <td>
-              User name to create a new SVN and/or MARIADB database
-              <ul>
-                <li>Defaults to root
-              </ul>
-            </td>
-        </tr>
-        <tr>
-            <td>
-               apache-svn,  
-               mariadb
-            </td>
-            <td>
-                LAMPS_USER_PASS
-            </td>
-            <td>
-                User password to create a new SVN and/or MARIADB database
-                <ul>
-                    <li>Defaults to 443
-                </ul>
-            </td>
-        </tr>
-        <tr>
-            <td COLSPAN=3>
-                &nbsp;
-            </td>
-        </tr>
-        <tr>
-            <td>
-               apache
-            </td>
             <td>
                 LAMPS_APACHE_HTTP
             </td>
@@ -131,9 +83,6 @@ The following fields are defined within the **lamps.conf** configuration file an
         </tr>
         <tr>
             <td>
-                apache
-            </td>
-            <td>
                 LAMPS_APACHE_HTTPS
             </td>
             <td>
@@ -145,9 +94,6 @@ The following fields are defined within the **lamps.conf** configuration file an
         </tr>
         <tr>
             <td>
-                apache
-            </td>
-            <td>
                 LAMPS_APACHE_WEB
             </td>
             <td>
@@ -158,14 +104,11 @@ The following fields are defined within the **lamps.conf** configuration file an
             </td>
         </tr>
         <tr>
-            <td COLSPAN=3>
-                &nbsp;
-            </td>
+            <th COLSPAN=2>
+                <br>apache-php5
+            </th>
         </tr>
         <tr>
-            <td>
-               apache-php5
-            </td>
             <td>
                 LAMPS_APACHE_5_HTTP
             </td>
@@ -178,9 +121,6 @@ The following fields are defined within the **lamps.conf** configuration file an
         </tr>
         <tr>
             <td>
-               apache-php5
-            </td>
-            <td>
                 LAMPS_APACHE_5_HTTPS
             </td>
             <td>
@@ -192,9 +132,6 @@ The following fields are defined within the **lamps.conf** configuration file an
         </tr>
         <tr>
             <td>
-                apache-php5
-            </td>
-            <td>
                 LAMPS_APACHE_5_WEB
             </td>
             <td>
@@ -205,14 +142,11 @@ The following fields are defined within the **lamps.conf** configuration file an
             </td>
         </tr>
         <tr>
-            <td COLSPAN=3>
-                &nbsp;
-            </td>
+            <th COLSPAN=2>
+                <br>apache-svn
+            </th>
         </tr>
         <tr>
-            <td>
-               apache-svn
-            </td>
             <td>
                 LAMPS_SVN_HTTP
             </td>
@@ -225,9 +159,6 @@ The following fields are defined within the **lamps.conf** configuration file an
         </tr>
         <tr>
             <td>
-               apache-svn
-            </td>
-            <td>
                 LAMPS_SVN_REPO
             </td>
             <td>
@@ -238,9 +169,6 @@ The following fields are defined within the **lamps.conf** configuration file an
             </td>
         </tr>
         <tr>
-            <td>
-               apache-svn
-            </td>
             <td>
                 LAMPS_SVN_USER
             </td>
@@ -253,9 +181,6 @@ The following fields are defined within the **lamps.conf** configuration file an
         </tr>
         <tr>
             <td>
-               apache-svn
-            </td>
-            <td>
                 LAMPS_SVN_PASS
             </td>
             <td>
@@ -267,9 +192,6 @@ The following fields are defined within the **lamps.conf** configuration file an
         </tr>
         <tr>
             <td>
-               apache-svn
-            </td>
-            <td>
                 LAMPS_SVN_HTML
             </td>
             <td>
@@ -280,14 +202,11 @@ The following fields are defined within the **lamps.conf** configuration file an
             </td>
         </tr>
         <tr>
-            <td COLSPAN=3>
-                &nbsp;
-            </td>
+            <th COLSPAN=2>
+                <br>mariadb
+            </th>
         </tr>
         <tr>
-            <td>
-               mariadb
-            </td>
             <td>
                 LAMPS_MARIADB
             </td>
@@ -300,9 +219,6 @@ The following fields are defined within the **lamps.conf** configuration file an
         </tr>
         <tr>
             <td>
-               mariadb
-            </td>
-            <td>
                 LAMPS_DB
             </td>
             <td>
@@ -313,9 +229,6 @@ The following fields are defined within the **lamps.conf** configuration file an
             </td>
         </tr>
         <tr>
-            <td>
-               mariadb
-            </td>
             <td>
                 LAMPS_ROOT
             </td>
@@ -328,9 +241,6 @@ The following fields are defined within the **lamps.conf** configuration file an
         </tr>
         <tr>
             <td>
-               mariadb
-            </td>
-            <td>
                 LAMPS_ROOT_PASS
             </td>
             <td>
@@ -341,14 +251,11 @@ The following fields are defined within the **lamps.conf** configuration file an
             </td>
         </tr>
         <tr>
-            <td COLSPAN=3>
-                &nbsp;
-            </td>
+            <th COLSPAN=2>
+                <br>phpmyadmin
+            </th>
         </tr>
         <tr>
-            <td>
-               phpmyadmin
-            </td>
             <td>
                 LAMPS_PHPMYADMIN
             </td>
