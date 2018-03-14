@@ -1,9 +1,4 @@
-### Manually configuring the Run script
-***
-The 
-**lamps-run**, creates and runs containers from each of the downloaded images.  The containers that are created must be configured in the **lamps-run** script to set the run-time options.
-***
-1. ### Configure the *apache* container (*Apache 2.2 + PHP-7*).
+### Configuring the _apache_ container (*Apache 2.2 + PHP-7*).
 
        docker run -d \ 
                   --name=apache \
