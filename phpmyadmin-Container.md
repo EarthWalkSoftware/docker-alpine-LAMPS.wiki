@@ -1,4 +1,6 @@
-### Configure the *phpmyadmin* container (*phpMyAdmin*).
+### Configure the *phpmyadmin* container (*phpMyAdmin*).  
+
+The following command line is included in the lamp-run script to create and run the mariadb container  
 
        docker run -d \
                   --name phpmyadmin \
@@ -7,7 +9,8 @@
                   -e MYSQL_ROOT_PASSWORD=$LAMPS_ROOT_PASS \
               phpmyadmin:latest  
 
-   #### Goto [phpmyadmin/phpmyadmin](https://github.com/phpmyadmin/docker) for a complete discussion of the available options and settings.  
+
+Refer to [phpmyadmin/phpmyadmin](https://github.com/phpmyadmin/docker) for a complete discussion of the available options and settings.  
 
    #### Minimum Option Settings
 
