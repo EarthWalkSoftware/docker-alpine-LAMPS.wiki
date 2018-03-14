@@ -5,7 +5,7 @@ Setup LAMPS
 - [Installing LAMPS Images](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Installing-the-LAMPS-Images)
   + [Installed scripts](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Installed-LAMPS-Scripts)  
 - [Configuring Containers](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Configuration-File)  
-  + [Manually Configuring](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Configuring-the-Run-Script)
+  + [apache Container](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/apache-Container)
   + [Configuration File]()
   + [Adding Fields]()
 ***  
