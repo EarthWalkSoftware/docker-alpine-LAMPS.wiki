@@ -6,6 +6,7 @@ Setup LAMPS
   + [Installed scripts](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Installed-LAMPS-Scripts)  
 - [Configuring Containers](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Configuration-File)  
   + [apache Container](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/apache-Container)
+  + [apache-php5 Container](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/apache-php5-Container)
   + [Configuration File]()
   + [Adding Fields]()
 ***  
