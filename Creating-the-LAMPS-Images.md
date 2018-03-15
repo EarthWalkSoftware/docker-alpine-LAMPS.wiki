@@ -4,7 +4,7 @@ ____
 ____  
 
 
-### lamps-install - Creating the LAMPS Containers.
+### lamps-install - Creating the LAMPS Images.
 
 The **lamps-install** script downloads (_docker pull_) each of the docker images required to build a **LAMPS** system.  The images are localized (_docker tag_) and the original images are removed (_docker rmi_).
 
