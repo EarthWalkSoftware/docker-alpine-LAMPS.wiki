@@ -3,7 +3,7 @@ ____
 [Initializing LAMPS Containers&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Initializing-containers)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==> Starting LAMPS Containers](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Starting-containers)  
 ____  
 
-### Running containers
+### lamps-run - Running containers
 
 ____  
 
