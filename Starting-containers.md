@@ -4,7 +4,15 @@ ____
  
 ____  
 
-### Starting containers
+### lamps-start - Starting containers
+
+The **lamps-start** script starts (_docker start_) each of the stopped **LAMPS** docker containers, usually only needed after running **lamps_stop** to stop all of the docker containers.  
+
+    docker start apache
+    docker start apache-php5
+    docker start apache-svn
+    docker start mariadb
+    docker start phpmyadmin
 
 ____  
 
