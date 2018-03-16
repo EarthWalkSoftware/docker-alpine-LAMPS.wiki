@@ -5,7 +5,7 @@ ____
 
 ### lamps-run - Running containers
 
-The **lamps-run** script imports the configuration file (_/config/lamps.conf_) and applies the configuration to each of the LAMPS docker images to create custom containers.  
+The **lamps-run** script imports the configuration file (_/config/lamps.conf_) and applies the configuration to each of the LAMPS docker images to create custom containers.  All of the containers are created in _daemon_ mode, and are conditioned to automatically restart on each restart of the LAMPS docker host, unless the container has been explicitly stopped by the user (docker stop) or the container fails.
 
     docker run -d \
                --name=apache \
