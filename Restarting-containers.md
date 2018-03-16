@@ -4,7 +4,15 @@ ____
  
 ____  
 
-### Restarting containers
+### lamps-restart - Restarting containers
+
+The **lamps-restart** script restarts (_docker restart_) each of the **LAMPS** docker containers, reapplying the original run parameters.  
+
+    docker restart apache
+    docker restart apache-php5
+    docker restart apache-svn
+    docker restart mariadb
+    docker restart phpmyadmin
 
 ____  
 
