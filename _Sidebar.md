@@ -14,7 +14,7 @@ Setup LAMPS
 ***  
 Running LAMPS  
 - [Creating images](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Creating-the-LAMPS-Images)
-- [Initializing containers]( )  
+- [Initializing containers](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Initializing-containers)  
 - [Running Containers]( )  
 - [Starting Containers]( )  
 - [Restarting Containers]( )  
