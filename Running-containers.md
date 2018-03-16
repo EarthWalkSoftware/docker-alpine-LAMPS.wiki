@@ -12,7 +12,7 @@ The **lamps-run** script imports the configuration file (_/config/lamps.conf_) a
                --restart unless-stopped \
                -p $LAMPS_APACHE_HTTP:80 \
                -p $LAMPS_APACHE_HTTPS:443\
-               -v $LAMPS_DATA/apache:/web \
+               -v $LAMPS_APACHE_WEB:/web \
            apache-php7:latest
 
     docker run -d \
@@ -20,7 +20,7 @@ The **lamps-run** script imports the configuration file (_/config/lamps.conf_) a
                --restart unless-stopped \
                -p $LAMPS_APACHE_5_HTTP:80 \
                -p $LAMPS_APACHE_5_HTTPS:443 \
-               -v $LAMPS_DATA/apache-php5:/web \
+               -v $LAMPS_APACHE_5_WEB:/web \
            apache-php5:latest
 
     docker run -d \
