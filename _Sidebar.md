@@ -15,11 +15,11 @@ Setup LAMPS
 Running LAMPS  
 - [Creating images](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Creating-the-LAMPS-Images)
 - [Initializing containers]( )  
-- [Rebuild Containers]( )  
-- [Start Containers]( )  
-- [Restart Containers]( )  
-- [Stop Containers]( )  
-- [Remove Containers]( )
+- [Running Containers]( )  
+- [Starting Containers]( )  
+- [Restarting Containers]( )  
+- [Stopping Containers]( )  
+- [Removing Containers]( )
 
 ***  
 Uninstalling LAMPS  
