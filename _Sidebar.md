@@ -13,8 +13,8 @@ Setup LAMPS
   + [Adding New Fields](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/adding-fields)
 ***  
 Running LAMPS  
-- [Creating containers](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Creating-the-LAMPS-Containers)
-- [Running containers]( )  
+- [Creating images](https://github.com/EarthWalkSoftware/docker-alpine-LAMPS/wiki/Creating-the-LAMPS-Images)
+- [Initializing containers]( )  
 - [Rebuild Containers]( )  
 - [Start Containers]( )  
 - [Restart Containers]( )  
