@@ -27,7 +27,11 @@ The **lamps-run** script imports the configuration file (_/config/lamps.conf_) a
                --name=apache-svn \
                --restart unless-stopped \
                -p $LAMPS_SVN_HTTP:80 \
-               -v $LAMPS_DATA/apache-svn/svn:/svn \
+               -v /data:/svn \
+               -e SVN_REPO=$LAMPS_SVN_REPO \
+               -e SVN_USER=$LAMPS_SVN_USER \
+               -e SVN_PASS=$LAMPS_SVN_PASS \
+               -e SVN_HTML=$LAMPS_SVN_HTML \
            apache-svn:latest
 
     docker run -d \
