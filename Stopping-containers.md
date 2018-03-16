@@ -4,7 +4,7 @@ ____
  
 ____  
 
-### Stopping containers
+### lamps-stop - Stopping containers
 
 
 The **lamps-stop** script stops (_docker stop_) each of the **LAMPS** docker containers.  
