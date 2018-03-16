@@ -4,7 +4,7 @@ ____
 ### lms-uninstall - Uninstalling LAMPS
 
     docker rmi lamps
-    docker rmi apache-php7
+    docker rmi apache
     docker rmi apache-php5
     docker rmi mariadb
     docker rmi apache-svn
