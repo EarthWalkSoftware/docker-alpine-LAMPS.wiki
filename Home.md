@@ -11,8 +11,8 @@ The alpine-LAMPS repository contains a group of shell scripts designed to instal
     <dt>MariaDB Database Server (a MySql spin)</dt>
       <dd>from <a href="https://hub.docker.com/r/nimmis/alpine-mariadb/">nimmis/alpine-mariadb</a></dd>
     <dt>PHP 7 or PHP 5 or both</dt>
-      <dd>from <a href="https://hub.docker.com/r/nimmis/alpine-apache-php7/">nimmis/alpine-apache-php7</a></dd>
-      <dd>from <a href="https://hub.docker.com/r/nimmis/alpine-apache-php5/">nimmis/alpine-apache-php5</a></dd>
+      <dd>from <a href="https://hub.docker.com/r/nimmis/alpine-apache-php7/">nimmis/alpine-apache-php7</a><br>
+      from <a href="https://hub.docker.com/r/nimmis/alpine-apache-php5/">nimmis/alpine-apache-php5</a></dd>
     <dt>Subversion Server (Apache2.2 + WebDAV + DAV-SVN)</dt>
       <dd>from <a href="https://hub.docker.com/r/earthwalksoftware/alpine-svn/">earthwalksoftware/alpine-svn</a><dd>
     <dt>phpMyAdmin</dt>
