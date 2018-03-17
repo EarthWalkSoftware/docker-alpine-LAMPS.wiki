@@ -4,8 +4,13 @@ ____
 ____  
 
 ### Adding new fields to the lamps.conf file.  
+The **lamps.conf** file does not exist inside the source for **earthwalksoftware/alpine-LAMPS**.  It is generated during _docker build_ from information in the **Dockerfile** by the **installLamps.sh** script.  
 
-The settable environment variables are defined in Dockerfile:  
+____  
+#### Modifying the source
+
+
+The environment variable defaults are defined in the **Dockerfile** source:  
 
     ENV LAMPS=/userbin \
         LCONFIG=/config \
@@ -28,7 +33,8 @@ The settable environment variables are defined in Dockerfile:
         LAMPS_DB=db \
         LAMPS_ROOT=yes \
         LAMPS_ROOT_PASS="" \
-        LAMPS_PHPMYADMIN=9000
+        LAMPS_PHPMYADMIN=9000  
+
 
 ____  
 
