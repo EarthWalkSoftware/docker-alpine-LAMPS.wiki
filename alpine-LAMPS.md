@@ -17,7 +17,7 @@ The following scripts may be used to control the created **LAMPS** containers:
   <tbody>
     <tr>
       <td><b>lamps-run</b></td>
-      <td>Create and run all <b>LAMPS</b> containers in the proper sequence and with the proper options and environment variables.</td>
+      <td>Create and run all <b>LAMPS</b> containers in the proper sequence and <br>with the proper options and environment variables.</td>
     </tr>
     <tr>
       <td colspan=2>&nbsp;</td>
