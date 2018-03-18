@@ -4,7 +4,8 @@ ____
 ____  
 
 ### Adding new fields to the lamps.conf file.  
-The **lamps.conf** file does not exist inside the source for **earthwalksoftware/alpine-LAMPS**.  It is generated during _docker build_ from information in the **Dockerfile** by the **installLamps.sh** script.  
+
+The **lamps.conf** file does not exist inside the source for **earthwalksoftware/alpine-LAMPS**.  It is generated during _docker run_ from information in the **Dockerfile** by the **installLamps.sh** script.  
 
 ____  
 #### Modifying the source
